@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Nepal — discover the country's landscapes, culture, history, people and places.">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>Explore Nepal | Discover the extraordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script type="module" src="assets/js/main.js"></script>
+<style>
+.province-section {
+  padding: 30px 0;
+}
+
+.province-section h2 {
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.province-section p {
+  color: #888;
+  margin-bottom: 18px;
+}
+
+.province-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.province-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border: 1px solid #dce4d8;
+  border-radius: 7px;
+  background: #f7f9f5;
+  color: #304d35;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.25s ease;
+  width: 300px;
+  height: 100px;
+}
+
+.province-box > span:first-child {
+  font-size: 11px;
+  color: #8a9a85;
+}
+
+.province-box .arrow {
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+.province-box:hover {
+  background: #315b3b;
+  color: white;
+  border-color: #315b3b;
+  transform: translateY(-3px);
+}
+
+.province-box:hover > span:first-child {
+  color: #d5e5d1;
+}
+</style>
+
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Explore Nepal home">
+        <span class="brand-mark">E<span>N</span></span>
+        <span class="brand-name">explore<span>nepal</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#discover">Discover</a>
+        <a class="nav-link" href="#regions">Regions</a>
+        <a class="nav-link" href="#stories">Stories</a>
+        <a class="nav-link" href="#about">About Nepal</a>
+      </nav>
+      <div class="nav-actions">
+        <!-- <button class="icon-button theme-toggle" aria-label="Switch colour theme" title="Switch theme"> -->
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        
+        <a class="button button-small button-dark" href="#discover">Start exploring <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="Himalayan mountain range at sunrise"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> A little country. A world of wonder.</p>
+        <h1 id="hero-title">The world is<br><em>closer</em> than you think.</h1>
+        <p class="hero-copy">From the roof of the world to living cultural traditions, discover the stories, places and people that make Nepal extraordinary.</p>
+        <a class="button button-light" href="#discover">Discover Nepal <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-dot"></span> 8° to 31° N · The heart of the Himalayas</div>
+      </div>
+      <div class="hero-side-label">NEPAL · 01 / 07</div>
+      <a class="scroll-cue" href="#discover"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="intro-section section-pad" id="discover">
+      <div class="container">
+        <div class="section-heading intro-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Welcome to Nepal</p>
+            <h2>One destination.<br><em>Endless discoveries.</em></h2>
+          </div>
+          <p class="section-description">A land of dramatic contrasts, where the highest mountains meet subtropical plains, and ancient heritage lives alongside a changing, creative nation.</p>
+        </div>
+
+        <form class="search-panel" role="search" id="site-search">
+        
+          <button class="button button-dark search-submit" type="submit"><a href="https://www.google.com/search?q=Explore+nepal&sca_esv=86d1d7364d4c4a4a&sxsrf=AKL5yDi57QkHdcZ0ffYlOsTPUKMvLU0M4A%3A1796025713975&ei=cS0Na4D4OsGsseMPnMHxuAE&biw=1436&bih=677&uact=5&oq=Explore+nepal&gs_lp=Egxnd3Mtd2l6LXNlcnAiDUV4cGxvcmUgbmVwYWwyEBAuGIAEGIoFGEMYxwEYrwEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBBAAGB4yBBAAGB4yBBAAGB5IyBtQ1wdY2hJwAXgBkAEAmAGyAaABygKqAQMwLjK4AQPIAQD4AQGYAgOgAt8CwgIKEAAYRxjWBBiwA8ICBhAAGAgYHsICCxAAGIAEGIoFGIYDwgIFEAAY7wWYAwCIBgGQBgiSBwMxLjKgB_AMsgcDMC4yuAfZAsIHAzItM8gHDYAIAQ&sclient=gws-wiz-serp"> Explore </a><span aria-hidden="true">↗</span></button>
+          <div class="search-results" id="search-results" aria-live="polite"></div>
+        </form>
+
+
+
+
+
+       <!-- Here is Land & nature -->
+
+        <div class="category-grid" id="category-grid">
+          <a class="category-card category-large" href="geography-preview.html" data-search="geography mountains rivers lakes nature">
+            <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=85" alt="Snow-covered Himalayan mountains" loading="lazy">
+            <span class="category-number">01 / LAND</span><span class="category-content"><span class="category-title">Land & nature</span><span class="category-link">Explore geography ↗</span></span>
+          </a>
+
+
+
+          
+          <!-- here is the cultural information -->
+          <a class="category-card" href="culture.html" data-search="culture traditions festivals people">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS125jkyGmi0UMoARgCfwnHGSq9F0DGoJxKdi2chP_bLA&s=10" alt="Traditional architecture in Kathmandu" loading="lazy">
+            <span class="category-number">02 / CULTURE</span><span class="category-content"><span class="category-title">Culture & heritage</span><span class="category-link">Meet the traditions ↗</span></span>
+          </a>
+          <a class="category-card" href="placeToGo.html" data-search="tourism travel destinations trekking">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFachL_6qWXS67IDja-Ec2dsb6draAyDOL5JE-4tXYXQ&s=10" alt="Mountain trekking landscape in Nepal" loading="lazy">
+            <span class="category-number">03 / JOURNEYS</span><span class="category-content"><span class="category-title">Places to go</span><span class="category-link">Find your journey ↗</span></span>
+          </a> 
+          <!-- history of nepal -->
+          <a class="category-card" href="history.html" data-search="history ancient Nepal heritage">
+            <img src="https://images.unsplash.com/photo-1609947017136-9daf32a5eb16?auto=format&fit=crop&w=900&q=85" alt="Historic pagoda temple" loading="lazy">
+            <span class="category-number">04 / STORIES</span><span class="category-content"><span class="category-title">History & stories</span><span class="category-link">Explore the past ↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="regions-section section-pad" id="regions">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Explore by region</p><h2>Seven provinces.<br><em>Countless perspectives.</em></h2></div>
+         
+        </div>
+        <div class="province-strip" id="province-list"></div>
+      </div>
+
+<section class="province-section">
+  <h2>Explore the Provinces of Nepal</h2>
+  <p>Discover all seven provinces of Nepal.</p>
+
+  <div class="province-list">
+
+    <a href="koshi.html" class="province-box">
+      <span>01</span> Koshi <span class="arrow">↗</span>
+    </a>
+
+    <a href="madhesh.html" class="province-box">
+      <span>02</span> Madhesh <span class="arrow">↗</span>
+    </a>
+
+    <a href="bagmati.html" class="province-box">
+      <span>03</span> Bagmati <span class="arrow">↗</span>
+    </a>
+
+    <a href="gandaki.html" class="province-box">
+      <span>04</span> Gandaki <span class="arrow">↗</span>
+    </a>
+
+    <a href="lumbini.html" class="province-box">
+      <span>05</span> Lumbini <span class="arrow">↗</span>
+    </a>
+
+    <a href="karnali.html" class="province-box">
+      <span>06</span> Karnali <span class="arrow">↗</span>
+    </a>
+
+    <a href="sudurpashchim.html" class="province-box">
+      <span>07</span> Sudurpashchim <span class="arrow">↗</span>
+    </a>
+
+  </div>
+</section>
+
+    </section>
+
+    <section class="feature-section" id="stories">
+      <div class="feature-photo"></div>
+      <div class="feature-copy">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> More than a place</p>
+        <h2>Every path<br>has a <em>story.</em></h2>
+        <p>Explore the ideas, beliefs, celebrations and everyday moments that shape life across Nepal. Get to know the country beyond the postcard.</p>
+        <a class="button button-light" href="culture.html">Discover our stories <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="facts-section section-pad" id="about">
+      <div class="container facts-layout">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Nepal at a glance</p><h2>A few facts.<br><em>A lot to know.</em></h2><p class="section-description">A quick introduction to the country. We will keep expanding this knowledge hub with carefully organised guides and references.</p></div>
+        <div class="facts-grid">
+          <div class="fact-card"><strong>7</strong><span>Provinces</span></div>
+          <div class="fact-card"><strong>77</strong><span>Districts</span></div>
+          <div class="fact-card"><strong>8</strong><span>Of the world's 14 eight-thousanders are in Nepal</span></div>
+          <div class="fact-card"><strong>1</strong><span>Living cultural mosaic</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div><a class="brand brand-footer" href="#top"><span class="brand-mark">E<span>N</span></span><span class="brand-name">explore<span>nepal</span></span></a><p class="footer-tagline">A growing guide to a remarkable country.</p></div>
+      <div class="footer-links"><div><span class="footer-label">Explore</span><a href="geography-preview.html">Geography</a><a href="history.html">History</a><a href="culture.html">Culture</a></div><div><span class="footer-label">Discover</span><a href="placeToGo.html">Tourism</a><a></a><a href="districts.html">Districts</a></div><div><span class="footer-label">Project</span><a href="about.html">About this project</a><a href="sitemap.html">Site map</a><a href="contact2.html">Contact</a></div></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> Explore Nepal</span><span>Made with curiosity in Nepal <span class="nepal-heart">♥</span></span></div>
+  </footer>
+</body>
+</html>

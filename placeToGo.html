@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Find your journey across Nepal: iconic destinations, trekking routes, Himalayan viewpoints, wildlife, culture and hidden places in all seven provinces.">
+<title>Places to Go | Find Your Journey — Explore Nepal</title>
+<style>
+:root{
+  --ink:#172b2b;--muted:#657575;--paper:#f7f8f4;--white:#fff;
+  --green:#1c6b52;--green2:#e5f1e9;--orange:#e58b43;--line:#e2e8e1;
+  --radius:22px;--shadow:0 14px 40px rgba(20,45,38,.08)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+.wrap{width:min(1180px,92%);margin:auto}
+.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{font-weight:900;letter-spacing:-.04em;font-size:1.25rem}.brand span{color:var(--green)}
+.navlinks{display:flex;gap:25px;color:#526463;font-size:.92rem}.navlinks a:hover{color:var(--green)}
+.navbtn{background:var(--green);color:white;padding:11px 18px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(115deg,rgba(9,35,31,.91),rgba(16,67,52,.68)),url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=2000&q=85") center/cover;color:white;padding:100px 0 76px}
+.kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:.18em;font-weight:800;color:#bfe2ce}
+.hero h1{font-size:clamp(2.8rem,7vw,5.7rem);line-height:.98;letter-spacing:-.06em;max-width:850px;margin:18px 0}
+.hero p{font-size:1.12rem;color:#e2eee8;max-width:680px;margin:22px 0 30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;font-weight:800;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--orange);color:#172b2b}.btn-light{border-color:#ffffff70;color:#fff;background:#ffffff12}
+.hero-note{margin-top:35px;font-size:.85rem;color:#d0e1d9}
+.section{padding:74px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:28px}
+.eyebrow{color:var(--green);font-weight:850;text-transform:uppercase;letter-spacing:.14em;font-size:.75rem}
+h2{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.05em;line-height:1.08;margin:9px 0 12px}
+.section-head p{color:var(--muted);max-width:590px;margin:0}
+.feature-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.feature{min-height:260px;border-radius:var(--radius);overflow:hidden;position:relative;padding:25px;display:flex;flex-direction:column;justify-content:end;color:white;background:linear-gradient(0deg,#102c26dd,#102c2600 75%),var(--bg,#315d4b)}
+.feature:first-child{min-height:350px;grid-row:span 2}
+.feature .emoji{position:absolute;right:22px;top:18px;font-size:2.5rem;filter:drop-shadow(0 5px 8px #0003)}
+.feature h3{font-size:1.65rem;line-height:1.1;margin:0 0 7px;letter-spacing:-.03em}
+.feature p{margin:0;color:#e1eee8;font-size:.92rem;max-width:330px}
+.feature small{font-weight:800;color:#c4e7d2;margin-bottom:8px;text-transform:uppercase;letter-spacing:.12em}
+.feature a{position:absolute;inset:0}
+.feature:hover{transform:translateY(-3px);transition:.2s}
+.filter-area{background:#fff;border:1px solid var(--line);padding:22px;border-radius:20px;margin-bottom:22px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.field{width:100%;border:1px solid #dce5dc;background:#fbfcfa;border-radius:12px;padding:13px 15px;color:var(--ink);outline-color:var(--green)}
+.filter-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:1px solid #dce5dc;background:white;color:#50615d;padding:8px 13px;border-radius:999px;cursor:pointer;font-size:.84rem;font-weight:700}
+.chip.active,.chip:hover{background:var(--green);border-color:var(--green);color:white}
+.result-line{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:15px 0;color:var(--muted);font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.place-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 3px 15px #102c2605;transition:.2s}
+.place-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card-art{height:155px;display:flex;align-items:center;justify-content:center;font-size:3.7rem;position:relative;background:linear-gradient(135deg,var(--c1,#d8e8dc),var(--c2,#8ab39c))}
+.card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#102c2618,transparent)}
+.card-body{padding:19px;display:flex;flex-direction:column;flex:1}
+.card-meta{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:10px}
+.pill{background:var(--green2);color:var(--green);font-size:.72rem;font-weight:800;padding:5px 9px;border-radius:999px}
+.pill.alt{background:#fff0e1;color:#96551c}
+.place-card h3{font-size:1.28rem;line-height:1.2;margin:0 0 8px;letter-spacing:-.025em}
+.place-card p{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid #eef1ec;font-size:.82rem;color:#64736f}
+.card-foot strong{color:var(--green)}
+.no-results{padding:40px;text-align:center;background:white;border:1px dashed #cad8cd;border-radius:18px;color:var(--muted);grid-column:1/-1}
+.guide-links{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.guide-link{display:flex;align-items:center;gap:16px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:18px;transition:.2s}
+.guide-link:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#a9c8b5}
+.guide-icon{display:grid;place-items:center;width:54px;height:54px;flex:0 0 54px;border-radius:15px;background:var(--green2);font-size:1.7rem}
+.culture-link .guide-icon{background:#fff0e1}
+.guide-link b{display:block;font-size:1.15rem}.guide-link small{display:block;color:var(--muted);font-size:.85rem;margin-top:3px}
+.guide-arrow{margin-left:auto;color:var(--green);font-size:1.4rem;font-weight:900}
+.photo-art{height:190px;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.photo-fallback{position:absolute;z-index:1;font-size:3.2rem;opacity:.9}
+.destination-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.destination-photo.loaded{opacity:1}
+.photo-source{position:absolute;z-index:3;right:8px;bottom:8px;padding:5px 8px;border-radius:7px;background:#102b25cc;color:white;font-size:.68rem;font-weight:700}
+.guide-cta{display:inline-flex;align-self:flex-start;margin-top:13px;color:var(--green);font-size:.82rem;font-weight:850}
+.guide-cta:hover{text-decoration:underline}
+.province-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.province{background:white;border:1px solid var(--line);border-radius:15px;padding:17px 10px;text-align:center;cursor:pointer}
+.province:hover{border-color:var(--green);background:var(--green2)}
+.province b{display:block;font-size:.92rem}.province span{display:block;color:var(--muted);font-size:.75rem;margin-top:4px}
+.journey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.journey{padding:24px;border-radius:19px;background:#fff;border:1px solid var(--line)}
+.journey .number{font-size:.78rem;color:var(--orange);font-weight:900;letter-spacing:.12em}
+.journey h3{font-size:1.35rem;margin:8px 0}.journey p{color:var(--muted);font-size:.9rem}
+.journey ul{padding-left:18px;color:#52615d;font-size:.88rem}
+.tips{background:#173d32;color:white;padding:58px 0}.tips h2{max-width:700px}.tips p{color:#d2e4dc;max-width:760px}
+.tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}
+.tip{border:1px solid #ffffff28;border-radius:16px;padding:19px;background:#ffffff08}
+.tip b{display:block;margin-bottom:6px}.tip span{font-size:.88rem;color:#d2e4dc}
+footer{padding:30px 0;background:#102b25;color:#c5d6cf;font-size:.85rem}
+.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.feature-grid{grid-template-columns:1fr 1fr}.feature:first-child{grid-row:auto;min-height:280px}.cards{grid-template-columns:repeat(2,1fr)}.province-grid{grid-template-columns:repeat(4,1fr)}.journey-grid{grid-template-columns:1fr 1fr}.navlinks{display:none}}
+@media(max-width:600px){.hero{padding:72px 0 55px}.section{padding:54px 0}.section-head{display:block}.guide-links,.feature-grid,.filters,.cards,.journey-grid,.tip-grid{grid-template-columns:1fr}.feature:first-child{min-height:250px}.province-grid{grid-template-columns:repeat(2,1fr)}.result-line{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="../../index.html">Explore <span>Nepal</span></a>
+  <nav class="navlinks" aria-label="Main navigation">
+   <a href="../../index.html">Home</a>
+   <a href="geography-preview.html">Land &amp; Nature</a>
+   <a href="culture.html">Culture &amp; Heritage</a>
+   <a href="placeToGo.html">Places to Go</a>
+  </nav>
+  <a class="navbtn" href="#find">Find a journey ↗</a>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="kicker">Places to go · Find your journey</div>
+  <h1>One country.<br>Endless journeys.</h1>
+  <p>From the world's highest mountains to peaceful lakes, ancient cities, sacred places and wild jungles—find the Nepal journey that feels like yours.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#find">Explore destinations ↓</a><a class="btn btn-light" href="#trekking">Discover trekking</a></div>
+  <div class="hero-note">Explore all seven provinces · Choose your travel style · Discover beyond the usual route</div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Start here</div><h2>Nepal’s unforgettable places</h2></div><p>These classic destinations make a wonderful introduction to Nepal. Combine them with lesser-known places to create a journey that is truly your own.</p></div>
+  <div class="feature-grid">
+   <article class="feature" style="--bg:linear-gradient(135deg,#1c5143,#6c9d7d)"><span class="emoji"></span><small>Himalayan adventure</small><h3>Everest &amp; Khumbu</h3> <img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEarhBWe3YR-rlPciom-PB7_J9ElN9WNdoW-_mX31n2Q&s=10"> <p>Mountain trails, Sherpa villages and the dramatic landscapes of Sagarmatha.</p><a href="https://www.google.com/search?q=Everest+and+Khumbu&sca_esv=b6689b2f2e8a9de6&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjxqdu2WOaUJfuhx35A6N9joEMl9w%3A1795949892536&ei=RAUMa9b_H7Sc4-EPwKzOqAI&ved=2ahUKEwjWsYPbgq2YAxU0zjgGHUCWEyUQ4dUDegQIBhAN&uact=5&oq=Everest+and+Khumbu&gs_lp=Egtnd3Mtd2l6LWltZyISRXZlcmVzdCBhbmQgS2h1bWJ1SOQSUKkMWKkMcAF4AJABAJgBpgKgAaYCqgEDMi0xuAEDyAEA-AEB-AECmAIBoAIOqAIKwgIKECMYyQIY6gIYJ5gDDpIHATGgBwyyBwC4BwDCBwMzLTHIBwiACAE&sclient=gws-wiz-img" aria-label="Explore Everest and Khumbu"> </a></article>
+   <article class="feature" style="--bg:linear-gradient(135deg,#3b6e91,#a6d3d6)"><span class="emoji"></span><small>Lakes &amp; mountains</small><h3>Pokhara</h3><p>Lake views, sunrise hills and gateways to the Annapurna region.</p><img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7k7ANEvvQ5A9OTlMkp9tGhwga7ftXNWiQOLRzXtNpA&s=10"> <a href="https://www.google.com/search?q=Explore+Pokhara&sca_esv=b6689b2f2e8a9de6&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiijmIQkD4bbQPBRG76q1TzGp91YA%3A1795950182319&ei=ZgYMa-n4Et--seMPpdn8yA4&ved=2ahUKEwjpw5rlg62YAxVfX2wGHaUsH-kQ4dUDegQIBhAN&uact=5&oq=Explore+Pokhara&gs_lp=Egtnd3Mtd2l6LWltZyIPRXhwbG9yZSBQb2toYXJhMgUQABiABDIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIGEAAYCBgeSJZmUIhXWIhXcAF4AJABAJgB6gGgAeoBqgEDMi0xuAEDyAEA-AEB-AECmAICoAL6AagCCsICChAjGMkCGOoCGCeYAwaSBwUxLjAuMaAH3AKyBwMyLTG4B_MBwgcDMi0yyAcKgAgB&sclient=gws-wiz-img" aria-label="Explore Pokhara"></a> </article>
+   <article class="feature" style="--bg:linear-gradient(135deg,#8c5b3d,#d6a66b)"><span class="emoji"></span><small>Living heritage</small><h3>Kathmandu Valley</h3><p>Historic squares, temples, stupas and traditional towns.</p> <img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7zzM6CEMHDOB4zRZiuGHNcJuMiQUv6r3NsIOLpaklPQ&s=10"> <a href="https://www.google.com/search?q=Explore+Kathmandu+Valley&sca_esv=b6689b2f2e8a9de6&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgp-iNQwOw4j3pK_hV-dTzhwN2cPQ%3A1795950598779&ei=BggMa6WIL7eUnesP6KOO6AY&ved=2ahUKEwilo-Wrha2YAxU3SmcHHeiRA20Q4dUDegQIBhAN&uact=5&oq=Explore+Kathmandu+Valley&gs_lp=Egtnd3Mtd2l6LWltZyIYRXhwbG9yZSBLYXRobWFuZHUgVmFsbGV5MgQQABgeSLEQUO0JWO0JcAF4AJABAJgB7wGgAe8BqgEDMi0xuAEDyAEA-AEB-AECmAICoAKBAqgCCsICChAjGMkCGOoCGCeYAw2SBwUxLjAuMaAHL7IHAzItMbgH9AHCBwUyLTEuMcgHDYAIAQ&sclient=gws-wiz-img" aria-label="Explore Kathmandu Valley"></a></article>
+   <article class="feature" style="--bg:linear-gradient(135deg,#497b4e,#a6c77b)"><span class="emoji"></span><small>Wild Nepal</small><h3>Chitwan &amp; Bardiya</h3><p>Forests, grasslands, wildlife and journeys through the Terai.</p> <img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSOPnbN9wuxp2lE_i3avK1WdfMPrhawJgb565HwiBEOA&s=10"> <a href="https://www.google.com/search?q=Explore+Chitwan+and+Bardiya&sca_esv=b6689b2f2e8a9de6&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgbZAOAWiLuhBwdsA1UcTlohNimSg%3A1795950719818&ei=fwgMa_DGMbmOseMPoof5yAQ&ved=2ahUKEwiwgsHlha2YAxU5R2wGHaJDHkkQ4dUDegQIBhAN&uact=5&oq=Explore+Chitwan+and+Bardiya&gs_lp=Egtnd3Mtd2l6LWltZyIbRXhwbG9yZSBDaGl0d2FuIGFuZCBCYXJkaXlhSPOOAVCiCFipiQFwAngAkAEAmAH_AaAB_wGqAQMyLTG4AQPIAQD4AQH4AQKYAgKgAgyoAgrCAgoQIxjJAhjqAhgnmAMFkgcBMqAHDLIHALgHAMIHAzItMsgHCIAIAQ&sclient=gws-wiz-img" aria-label="Explore Chitwan and Bardiya"></a></article>
+   <article class="feature" style="--bg:linear-gradient(135deg,#8b6d9e,#d8c5e2)"><span class="emoji"></span><small>Peace &amp; pilgrimage</small><h3>Lumbini</h3><p>A meaningful visit to the birthplace traditionally associated with Buddha.</p> <img loading="lazy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJrp4zSK-qS12exTod-25-3ggVnkT0XM7pOQs6ayQNg&s=10"> <a href="https://www.google.com/search?sca_esv=c767b86aab7f0f28&sxsrf=AKL5yDjHEb6U64uh2b4-OPQrP2EYd4eyDQ:1795950947251&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVfnwA0k4pzZ9d-ZbRA0e6tyMarCuvGFBor0-rVV7URIcCJ94wRYVal-moMZfsjcBDsaVmAysK6-yA6A7oPf8DYDzHdMibfQawFB3ep6DUuz3yBtm-Noq_eKGe-xOMocfusXIZU1RPyB_Rx5E34QkkIVIXbQmrjRDzK_cI4rmom3_BdyevA&q=Explore+Lumbini&sa=X&ved=2ahUKEwjhmvrRhq2YAxWEamwGHW3JBmEQtKgLegQIHBAB&biw=1436&bih=677&dpr=1.34" aria-label="Explore Lumbini"></a></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="destination-guides" style="padding:28px 0 18px">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Learn before you go</div><h2>Explore Nepal’s guidebooks</h2></div>
+   <p>Choose a destination here, then learn more about Nepal’s landscapes and heritage in these companion guides.</p>
+  </div>
+  <div class="guide-links">
+   <a class="guide-link nature-link" href="geography-preview.html">
+    <span class="guide-icon">🌿</span><span><b>Land &amp; Nature</b><small>Mountains, rivers, lakes, climate, regions and protected areas</small></span><span class="guide-arrow">↗</span>
+   </a>
+   <a class="guide-link culture-link" href="culture.html">
+    <span class="guide-icon">🏛️</span><span><b>Culture &amp; Heritage</b><small>Festivals, communities, architecture, traditions and food culture</small></span><span class="guide-arrow">↗</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="find" style="padding-top:20px">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Explore the map of experiences</div><h2>Find your journey</h2></div><p>Search a place, browse by province, or choose the kind of experience you want. This directory is designed to grow as Explore Nepal grows.</p></div>
+  <div class="filter-area">
+   <div class="filters">
+    <input class="field" id="search" type="search" placeholder="Search places, regions, experiences…" aria-label="Search destinations">
+    <select class="field" id="province" aria-label="Filter by province"><option value="">All provinces</option><option>Koshi</option><option>Madhesh</option><option>Bagmati</option><option>Gandaki</option><option>Lumbini</option><option>Karnali</option><option>Sudurpashchim</option></select>
+    <select class="field" id="category" aria-label="Filter by journey type"><option value="">All journey types</option><option>Trekking</option><option>Nature</option><option>Culture</option><option>Spiritual</option><option>Wildlife</option><option>Adventure</option><option>City &amp; Town</option><option>Hidden Gem</option></select>
+   </div>
+   <div class="filter-tags" id="quickFilters">
+    <button class="chip active" data-type="">All places</button><button class="chip" data-type="Trekking">Trekking</button><button class="chip" data-type="Nature">Nature</button><button class="chip" data-type="Culture">Culture</button><button class="chip" data-type="Wildlife">Wildlife</button><button class="chip" data-type="Spiritual">Spiritual</button><button class="chip" data-type="Adventure">Adventure</button>
+   </div>
+  </div>
+  <div class="result-line"><span id="resultCount" aria-live="polite">Showing destinations</span><span>Tip: select a province to explore region by region. Destination photos are sourced from Wikimedia Commons when available.</span></div>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<section class="section" id="provinces" style="background:#edf3ed">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Travel across Nepal</div><h2>Explore all 7 provinces</h2></div><p>Every province has its own landscapes, communities, stories and places worth discovering. Select one to filter the destination directory.</p></div>
+  <div class="province-grid">
+   <button class="province" data-province="Koshi"><b>Koshi</b><span>Eastern Himalaya</span></button>
+   <button class="province" data-province="Madhesh"><b>Madhesh</b><span>Mithila &amp; Terai</span></button>
+   <button class="province" data-province="Bagmati"><b>Bagmati</b><span>Heritage &amp; hills</span></button>
+   <button class="province" data-province="Gandaki"><b>Gandaki</b><span>Annapurna country</span></button>
+   <button class="province" data-province="Lumbini"><b>Lumbini</b><span>Spiritual &amp; plains</span></button>
+   <button class="province" data-province="Karnali"><b>Karnali</b><span>Remote wilderness</span></button>
+   <button class="province" data-province="Sudurpashchim"><b>Sudurpashchim</b><span>Far-west landscapes</span></button>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="trekking">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Walk into the Himalaya</div><h2>Choose your trekking adventure</h2></div><p>Nepal has trails for different interests and fitness levels—from gentle hill walks to demanding high-altitude journeys. Always check current route conditions and requirements before departure.</p></div>
+  <div class="journey-grid">
+   <article class="journey"><div class="number">01 · CLASSIC HIMALAYA</div><h3>Everest Base Camp</h3><p>Follow the Khumbu trail through mountain villages and high Himalayan scenery.</p><ul><li>Region: Everest / Khumbu</li><li>Best suited to: prepared trekkers</li><li>Highlights: Namche, Tengboche, base camp area</li></ul></article>
+   <article class="journey"><div class="number">02 · BIG MOUNTAIN VIEWS</div><h3>Annapurna Circuit</h3><p>A varied journey through changing landscapes and high mountain passes.</p><ul><li>Region: Annapurna / Manang</li><li>Best suited to: experienced hikers with acclimatization</li><li>Highlights: Manang, Thorong La, Mustang side</li></ul></article>
+   <article class="journey"><div class="number">03 · SHORTER TREK</div><h3>Poon Hill</h3><p>A popular shorter trek with sunrise views across the Annapurna and Dhaulagiri ranges.</p><ul><li>Region: Ghorepani</li><li>Best suited to: first-time trekkers</li><li>Highlights: forest trails, villages, viewpoint</li></ul></article>
+   <article class="journey"><div class="number">04 · QUIET VALLEY</div><h3>Langtang Valley</h3><p>Explore a beautiful Himalayan valley, mountain settlements and Tamang heritage.</p><ul><li>Region: north of Kathmandu</li><li>Best suited to: hikers with good preparation</li><li>Highlights: Kyanjin area, valley landscapes</li></ul></article>
+   <article class="journey"><div class="number">05 · REMOTE CULTURE</div><h3>Manaslu Circuit</h3><p>A rewarding circuit through mountain communities and spectacular terrain.</p><ul><li>Region: Manaslu</li><li>Best suited to: prepared trekkers</li><li>Highlights: Larke Pass, mountain villages</li></ul></article>
+   <article class="journey"><div class="number">06 · OFF THE BEATEN PATH</div><h3>Upper Mustang</h3><p>Discover arid trans-Himalayan landscapes, cave country and distinctive local culture.</p><ul><li>Region: Mustang</li><li>Best suited to: guided, well-planned journeys</li><li>Highlights: Lo Manthang, desert-like valleys</li></ul></article>
+   <article class="journey"><div class="number">07 · GLACIAL LAKES</div><h3>Gokyo Lakes</h3><p>Visit turquoise high-altitude lakes and wide views of the Everest region.</p><ul><li>Region: Khumbu</li><li>Best suited to: trekkers with acclimatization</li><li>Highlights: Gokyo, Gokyo Ri, lakes</li></ul></article>
+   <article class="journey"><div class="number">08 · WILD WEST</div><h3>Rara &amp; Jumla Trails</h3><p>Explore remote western landscapes around Nepal’s largest lake and surrounding hills.</p><ul><li>Region: Karnali</li><li>Best suited to: independent planning or local support</li><li>Highlights: Rara Lake, forests, quiet trails</li></ul></article>
+   <article class="journey"><div class="number">09 · GREAT HIMALAYAN TRAIL</div><h3>Long-distance Nepal</h3><p>A network of challenging routes linking remote Himalayan regions from east to west.</p><ul><li>Region: across Nepal</li><li>Best suited to: very experienced expedition trekkers</li><li>Highlights: remote valleys and diverse landscapes</li></ul></article>
+  </div>
+ </div>
+</section>
+
+<section class="tips">
+ <div class="wrap">
+  <div class="eyebrow" style="color:#bfe2ce">Plan responsibly</div><h2>Make the journey safe, thoughtful &amp; unforgettable.</h2>
+  <p>Mountain conditions, permits, transport and access can change. Use this page for inspiration, then confirm practical details with official authorities and trusted local operators before you travel.</p>
+  <div class="tip-grid">
+   <div class="tip"><b>Altitude &amp; acclimatization</b><span>Ascend gradually, allow rest days, recognize altitude illness symptoms and descend if unwell.</span></div>
+   <div class="tip"><b>Permits &amp; local guides</b><span>Check current national park, conservation area, restricted-area and guide requirements for your exact route.</span></div>
+   <div class="tip"><b>Respect local places</b><span>Ask before photographing people, follow temple customs, carry out waste and support local communities.</span></div>
+  </div>
+  <p style="margin-top:24px;font-size:.85rem">Official planning reference: <a href="https://ntb.gov.np/en/places-to-go" target="_blank" rel="noopener" style="text-decoration:underline">Nepal Tourism Board – Places to Go</a> · <a href="https://ntb.gov.np/en/things-to-do/trekking" target="_blank" rel="noopener" style="text-decoration:underline">Trekking in Nepal</a> · <a href="https://ntb.gov.np/en/plan-your-trip/before-you-come/tims-card" target="_blank" rel="noopener" style="text-decoration:underline">Trekking information</a></p>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><span>© Explore Nepal · Places to Go</span><span>Discover thoughtfully. Travel respectfully.</span><a href="../../index.html">Back to home ↑</a></div></footer>
+
+<script>
+const destinations = [
+{name:"kathmandu city", province:"Bagmati",type:"Culture",emoji:"",desc:"Explore Kathmandu, Patan and Bhaktapur: historic squares, temples, stupas, art and living traditions.",tag:"First-time essential",time:"2–4 days",c1:"#d9c2a4",c2:"#9a7557"},
+{name:"Pokhara city",province:"Gandaki",type:"Nature",emoji:"",desc:"A lakeside base for mountain views, peaceful walks, caves, waterfalls and outdoor adventures.",tag:"Lakes & mountains",time:"2–4 days",c1:"#c4e3e9",c2:"#659cae"},
+{name:"Everest & Khumbu",province:"Koshi",type:"Trekking",emoji:"",desc:"Sherpa settlements, high mountain trails and the gateway to Sagarmatha National Park.",tag:"Himalayan classic",time:"7–16+ days",c1:"#d9e6e8",c2:"#6e9eaf"},
+{name:"Annapurna Region",province:"Gandaki",type:"Trekking",emoji:"",desc:"A diverse trekking region with mountain villages, forests, high passes and Himalayan panoramas.",tag:"Trekking hub",time:"3–21 days",c1:"#d6e4d4",c2:"#739b7a"},
+{name:"Chitwan National Park",province:"Bagmati",type:"Wildlife",emoji:"",desc:"Explore subtropical forests and grasslands in search of rhinos, birds and other wildlife.",tag:"Jungle discovery",time:"2–3 days",c1:"#d5e4b6",c2:"#779653"},
+{name:"Lumbini",province:"Lumbini",type:"Spiritual",emoji:"",desc:"Visit the sacred garden and monastic zone associated with the birth of Siddhartha Gautama.",tag:"World heritage",time:"1–2 days",c1:"#e8d7b9",c2:"#b29b6a"},
+{name:"Janakpur",province:"Madhesh",type:"Spiritual",emoji:"",desc:"Discover Mithila culture, Janaki Mandir, sacred ponds and the traditions of the eastern Terai.",tag:"Mithila heritage",time:"1–2 days",c1:"#f0d4b7",c2:"#c78d62"},
+{name:"Bardiya National Park",province:"Lumbini",type:"Wildlife",emoji:"",desc:"A quieter western Terai wilderness known for rich wildlife habitats and birdwatching.",tag:"Wild Nepal",time:"2–4 days",c1:"#d2e1b5",c2:"#6c9252"},
+{name:"Ilam & Shree Antu",province:"Koshi",type:"Nature",emoji:"",desc:"Rolling tea gardens, misty hills and sunrise landscapes in eastern Nepal.",tag:"Green hills",time:"2–3 days",c1:"#c8e0c4",c2:"#67996c"},
+{name:"Khaptad National Park",province:"Sudurpashchim",type:"Nature",emoji:"",desc:"Open meadows, forests, quiet trails and spiritual landscapes in far-western Nepal.",tag:"Peaceful wilderness",time:"2–4 days",c1:"#d6e4bd",c2:"#8aa16a"},
+{name:"Palpa & Tansen",province:"Lumbini",type:"City & Town",emoji:"",desc:"A charming hill town with traditional streets, views and a rich local history.",tag:"Heritage town",time:"1–2 days",c1:"#e8d4b7",c2:"#b18a64"},
+{name:"Bandipur",province:"Gandaki",type:"City & Town",emoji:"",desc:"A preserved hilltop bazaar with traditional architecture and views toward the Himalaya.",tag:"Hill town",time:"1–2 days",c1:"#e7d4b7",c2:"#a98b6c"},
+{name:"Gosaikunda Lake",province:"Bagmati",type:"Trekking",emoji:"",desc:"A sacred alpine lake reached by a mountain trek through the Langtang area.",tag:"High-altitude lake",time:"3–6 days",c1:"#c4e0e6",c2:"#5e9aaa"},
+{name:"Langtang Valley",province:"Bagmati",type:"Trekking",emoji:"",desc:"A beautiful Himalayan valley with mountain scenery, yak pastures and Tamang communities.",tag:"Valley trek",time:"7–10 days",c1:"#d3e1e6",c2:"#7a9eaf"},
+{name:"Mardi Himal",province:"Gandaki",type:"Trekking",emoji:"",desc:"A scenic ridge trek with close views of Machhapuchhre and the Annapurna range.",tag:"Ridge trek",time:"4–7 days",c1:"#d6e5e4",c2:"#6d9ca0"},
+{name:"Poon Hill & Ghorepani",province:"Gandaki",type:"Trekking",emoji:"",desc:"A classic shorter trek for forest paths, village stays and sunrise mountain views.",tag:"Short trek",time:"3–5 days",c1:"#e9d5b5",c2:"#b88b5d"},
+{name:"Manaslu Circuit",province:"Gandaki",type:"Trekking",emoji:"",desc:"A demanding circuit through remote mountain villages and dramatic high-altitude scenery.",tag:"Remote circuit",time:"12–18 days",c1:"#d1e1e4",c2:"#7395a0"},
+{name:"Upper Mustang",province:"Gandaki",type:"Culture",emoji:"",desc:"Explore the trans-Himalayan landscape, ancient settlements and distinctive Tibetan-influenced heritage.",tag:"Trans-Himalaya",time:"10–14 days",c1:"#e8cda8",c2:"#b98555"},
+{name:"Muktinath & Jomsom",province:"Gandaki",type:"Spiritual",emoji:"",desc:"A significant pilgrimage destination amid the dramatic landscapes of Mustang.",tag:"Pilgrimage & mountains",time:"2–5 days",c1:"#e4d4b9",c2:"#a99b7a"},
+{name:"Tilicho Lake",province:"Gandaki",type:"Trekking",emoji:"",desc:"A high-altitude lake reached on a challenging side journey in the Annapurna region.",tag:"High-altitude adventure",time:"Add-on trek",c1:"#c8e3e7",c2:"#659da9"},
+{name:"Rara Lake",province:"Karnali",type:"Nature",emoji:"",desc:"Nepal’s largest lake, surrounded by forested hills and the quiet landscapes of Karnali.",tag:"Remote lake",time:"3–6 days",c1:"#c4e2e5",c2:"#6a9ea8"},
+{name:"Shey Phoksundo Lake",province:"Karnali",type:"Nature",emoji:"",desc:"A striking turquoise lake in Dolpo, with dramatic cliffs and remote Himalayan culture.",tag:"Wild west",time:"6–12+ days",c1:"#bfe1e9",c2:"#478fa6"},
+{name:"Upper Dolpo",province:"Karnali",type:"Trekking",emoji:"",desc:"A remote trekking region of high passes, stark landscapes and distinctive cultural heritage.",tag:"Expedition journey",time:"2–4 weeks",c1:"#e3d0b1",c2:"#ad8d66"},
+{name:"Kanchenjunga",province:"Koshi",type:"Trekking",emoji:"",desc:"A challenging eastern Himalayan journey through varied landscapes and remote settlements.",tag:"Remote Himalaya",time:"18–25 days",c1:"#d6e2e7",c2:"#7e9eac"},
+{name:"Makalu Barun",province:"Koshi",type:"Nature",emoji:"",desc:"A dramatic protected landscape of deep valleys, forests and high Himalayan terrain.",tag:"Wild nature",time:"Trek / expedition",c1:"#cbdcc8",c2:"#5c896a"},
+{name:"Ilam Tea Gardens",province:"Koshi",type:"Nature",emoji:"",desc:"Visit tea-growing landscapes, local markets and green eastern hill country.",tag:"Slow travel",time:"1–3 days",c1:"#cbe2c1",c2:"#6e9a63"},
+{name:"Pathibhara Devi",province:"Koshi",type:"Spiritual",emoji:"",desc:"A revered hilltop pilgrimage destination in eastern Nepal.",tag:"Pilgrimage",time:"1–3 days",c1:"#e7d2b4",c2:"#b28c62"},
+{name:"Halesi Mahadev",province:"Koshi",type:"Spiritual",emoji:"",desc:"A sacred cave and pilgrimage site in the hills of eastern Nepal.",tag:"Sacred cave",time:"1–2 days",c1:"#d8c7ae",c2:"#9e8766"},
+{name:"Bhedetar & Dharan",province:"Koshi",type:"Nature",emoji:"",desc:"Hill viewpoints, local food, forest walks and a gateway to eastern hill destinations.",tag:"Eastern hills",time:"1–2 days",c1:"#d3e4d5",c2:"#7da68a"},
+{name:"Koshi Tappu Wildlife Reserve",province:"Koshi",type:"Wildlife",emoji:"",desc:"A wetland and grassland landscape known for birdwatching and riverine wildlife.",tag:"Birdwatching",time:"1–2 days",c1:"#d6e6bd",c2:"#8eaa62"},
+{name:"Janakpur Dham",province:"Madhesh",type:"Culture",emoji:"",desc:"Experience Mithila art, local traditions, sacred ponds and the colorful cityscape.",tag:"Mithila culture",time:"1–2 days",c1:"#f0d8b9",c2:"#c58f5e"},
+{name:"Parsa National Park",province:"Madhesh",type:"Wildlife",emoji:"",desc:"Explore forest habitat in the central Terai near the borderlands of Madhesh and Bagmati.",tag:"Forest wilderness",time:"Day trip / stay",c1:"#d2e1b7",c2:"#759750"},
+{name:"Simraungadh",province:"Madhesh",type:"History",emoji:"",desc:"Discover historic remains and stories from an important medieval settlement in the plains.",tag:"Historic site",time:"Day trip",c1:"#e6d2b4",c2:"#ad8b65"},
+{name:"Nagarkot",province:"Bagmati",type:"Nature",emoji:"",desc:"A popular hill destination for Himalayan panoramas and sunrise or sunset views.",tag:"Viewpoint",time:"1–2 days",c1:"#d7e4e7",c2:"#8daab3"},
+{name:"Dhulikhel",province:"Bagmati",type:"City & Town",emoji:"",desc:"A heritage town and scenic base for hill walks and mountain-view experiences.",tag:"Town & trails",time:"1–2 days",c1:"#e5d2b8",c2:"#a68b68"},
+{name:"Nuwakot Durbar",province:"Bagmati",type:"Culture",emoji:"",desc:"Explore historic palace architecture and hill-town heritage northwest of Kathmandu.",tag:"Historic architecture",time:"Day trip",c1:"#e4cfb4",c2:"#a98762"},
+{name:"Gosaikunda & Helambu",province:"Bagmati",type:"Trekking",emoji:"",desc:"Combine mountain trails, sacred lakes and villages on a rewarding trek north of the valley.",tag:"Trek & culture",time:"5–10 days",c1:"#d3e3df",c2:"#7d9e93"},
+{name:"Manakamana Temple",province:"Gandaki",type:"Spiritual",emoji:"",desc:"A popular hilltop temple pilgrimage with views across the surrounding hills.",tag:"Pilgrimage",time:"Half day / day",c1:"#e9d3b5",c2:"#b58c61"},
+{name:"Begnas & Rupa Lakes",province:"Gandaki",type:"Nature",emoji:"",desc:"Quieter lakes near Pokhara for relaxing, boating and rural lakeside scenery.",tag:"Peaceful lakes",time:"Half day / day",c1:"#c5e3e8",c2:"#74a6ae"},
+{name:"Ghandruk",province:"Gandaki",type:"Culture",emoji:"",desc:"A well-known Gurung village with traditional architecture and mountain views.",tag:"Village experience",time:"1–2 days",c1:"#e4d5bc",c2:"#a58b6a"},
+{name:"Dhorpatan Hunting Reserve",province:"Lumbini",type:"Nature",emoji:"",desc:"A distinctive highland reserve with open landscapes and remote settlement areas.",tag:"Remote nature",time:"Multi-day",c1:"#d3dfc4",c2:"#7c9668"},
+{name:"Bardia Tharu Villages",province:"Lumbini",type:"Culture",emoji:"",desc:"Experience local Tharu culture, community activities and the landscape around Bardia.",tag:"Community travel",time:"1–2 days",c1:"#e3d3b7",c2:"#a48b63"},
+{name:"Tansen & Rani Mahal",province:"Lumbini",type:"Culture",emoji:"",desc:"Explore Tansen’s historic lanes and the riverside palace often called the Taj Mahal of Nepal.",tag:"Heritage & views",time:"1–2 days",c1:"#e5d0b2",c2:"#b08a61"},
+{name:"Swargadwari",province:"Lumbini",type:"Spiritual",emoji:"",desc:"A revered pilgrimage destination in the hills of western Nepal.",tag:"Spiritual journey",time:"1–2 days",c1:"#e5d3b7",c2:"#b18c63"},
+{name:"Banke National Park",province:"Lumbini",type:"Wildlife",emoji:"",desc:"A protected Terai landscape for nature-focused travel and wildlife conservation awareness.",tag:"Terai nature",time:"Day trip / stay",c1:"#d4e3b8",c2:"#7e9a56"},
+{name:"Karnali River",province:"Karnali",type:"Adventure",emoji:"",desc:"A famous river journey destination for rafting and wilderness experiences with expert operators.",tag:"River adventure",time:"Multi-day",c1:"#c4e2e4",c2:"#6699a4"},
+{name:"Jumla & Sinja Valley",province:"Karnali",type:"Culture",emoji:"",desc:"Discover remote hill landscapes and important historical-cultural sites in Karnali.",tag:"History & hills",time:"3–6 days",c1:"#e3d6b7",c2:"#ad9568"},
+{name:"Humla & Limi Valley",province:"Karnali",type:"Trekking",emoji:"",desc:"A remote western Himalayan journey requiring careful planning and local expertise.",tag:"Remote expedition",time:"2+ weeks",c1:"#d4e1e5",c2:"#7d9ca8"},
+{name:"Api Nampa Conservation Area",province:"Sudurpashchim",type:"Nature",emoji:"",desc:"Explore far-western mountain landscapes, valleys and nature in a less-visited region.",tag:"Far-west wilderness",time:"Multi-day",c1:"#d5e2df",c2:"#7b9d8e"},
+{name:"Shuklaphanta National Park",province:"Sudurpashchim",type:"Wildlife",emoji:"",desc:"A western Terai protected area known for grasslands and wildlife viewing opportunities.",tag:"Grassland safari",time:"1–2 days",c1:"#dce8bd",c2:"#8fa75f"},
+{name:"Badimalika",province:"Sudurpashchim",type:"Trekking",emoji:"",desc:"A highland pilgrimage and trekking destination with expansive far-western landscapes.",tag:"Highland journey",time:"Multi-day",c1:"#d7e3d8",c2:"#8ba38f"},
+{name:"Dodhara Chandani Bridge",province:"Sudurpashchim",type:"Hidden Gem",emoji:"",desc:"Visit a distinctive long suspension bridge and explore the far-western border region.",tag:"Local discovery",time:"Day trip",c1:"#cfe1e7",c2:"#7b9eab"},
+{name:"Chandragiri Hills",province:"Bagmati",type:"Adventure",emoji:"",desc:"A convenient hill escape near Kathmandu with views, forest surroundings and a cable car.",tag:"Easy escape",time:"Half day",c1:"#d4e4d8",c2:"#85a88e"},
+{name:"Kirtipur",province:"Bagmati",type:"Culture",emoji:"",desc:"A historic Newar town with traditional streets, temples and a strong local character.",tag:"Near Kathmandu",time:"Half day",c1:"#e4d1b8",c2:"#aa8967"},
+{name:"Bhotekoshi River",province:"Bagmati",type:"Adventure",emoji:"",desc:"A well-known area for river adventure activities; use qualified operators and check conditions.",tag:"Adrenaline",time:"1–2 days",c1:"#c5e0e5",c2:"#679aa7"},
+{name:"Trishuli River",province:"Bagmati",type:"Adventure",emoji:"",desc:"A popular rafting river that can be combined with road journeys between major destinations.",tag:"Rafting",time:"Half day / overnight",c1:"#c8e2e6",c2:"#6d9da8"},
+{name:"Bungamati & Khokana",province:"Bagmati",type:"Culture",emoji:"",desc:"Traditional valley settlements known for craft traditions, local life and heritage streets.",tag:"Living heritage",time:"Half day",c1:"#e4d1b8",c2:"#a98b68"},
+{name:"Tsum Valley",province:"Gandaki",type:"Trekking",emoji:"",desc:"A remote Himalayan valley with monasteries, villages and distinctive cultural landscapes.",tag:"Remote cultural trek",time:"12–18 days",c1:"#d5e3e7",c2:"#799ba8"},
+{name:"Dhaulagiri Circuit",province:"Gandaki",type:"Trekking",emoji:"",desc:"A demanding expedition-style trek through high passes and dramatic mountain terrain.",tag:"Expert trek",time:"2–3 weeks",c1:"#d7e2e6",c2:"#809ba7"},
+{name:"Makalu Base Camp",province:"Koshi",type:"Trekking",emoji:"",desc:"A challenging trek into a remote eastern Himalayan landscape beneath Makalu.",tag:"Remote trek",time:"18–22 days",c1:"#d5e3e7",c2:"#7797a5"},
+{name:"Panch Pokhari",province:"Bagmati",type:"Trekking",emoji:"",desc:"A mountain pilgrimage route to a cluster of sacred lakes in the hills northeast of Kathmandu.",tag:"Lake trek",time:"4–7 days",c1:"#c7e2e5",c2:"#7aa5ad"},
+{name:"Jiri",province:"Bagmati",type:"Nature",emoji:"",desc:"A scenic hill town and traditional approach area for journeys toward the Everest region.",tag:"Classic trailhead",time:"1–2 days",c1:"#d1e3cf",c2:"#7ba17b"},
+{name:"khumai dada", province:"Gandaki",type:"Trekking",emoji:"",desc:"Khumai Danda — a magical ridge above the clouds, offering unforgettable sunrise views of the majestic Himalayas.",tag:"First-time essential",time:"2–3 days",c1:"#d9c2a4",c2:"#9a7557"},
+{name:"Kori", province:"Gandaki",type:"Trekking",emoji:"",desc:"Kori Danda — where golden sunrises kiss the Himalayas and every step leads to breathtaking beauty.",tag:"First-time essential",time:"2–3 days",c1:"#d9c2a4",c2:"#9a7557"},
+{name:"Karpu", province:"Gandaki",type:"Trekking",emoji:"",desc:"Krapu Danda — a hidden Himalayan paradise where peaceful trails meet breathtaking mountain views.",tag:"First-time essential",time:"1-2 days",c1:"#d9c2a4",c2:"#9a7557"},
+{name:"Kapuche Lake", province:"Gandaki",type:"Trekking",emoji:"",desc:"Kapuche Lake — a pristine glacial gem nestled beneath towering peaks, where the Himalayas reflect in crystal-clear turquoise waters.",tag:"First-time essential",time:"1-2 days",c1:"#d9c2a4",c2:"#9a7557"}
+];
+
+const searchEl=document.getElementById("search"),provinceEl=document.getElementById("province"),categoryEl=document.getElementById("category"),cardsEl=document.getElementById("cards"),countEl=document.getElementById("resultCount");
+let quickType="";
+function card(d){
+ const guide = ["Trekking","Nature","Wildlife","Adventure"].includes(d.type)
+   ? {label:"Read Land & Nature guide",href:"../geography/index.html"}
+   : {label:"Read Culture & Heritage guide",href:"../culture/index.html"};
+ return `<article class="place-card">
+  <div class="card-art photo-art" data-photo-key="${encodeURIComponent(d.name)}" style="--c1:${d.c1};--c2:${d.c2}">
+   <span class="photo-fallback" aria-hidden="true">${d.emoji}</span>
+   <img class="destination-photo" alt="${d.name}, Nepal" loading="lazy" decoding="async">
+   <a class="photo-source" target="_blank" rel="noopener" hidden aria-label="View photo source for ${d.name}">Photo source ↗</a>
+  </div>
+  <div class="card-body">
+   <div class="card-meta"><span class="pill">${d.province}</span><span class="pill alt">${d.type}</span></div>
+   <h3>${d.name}</h3><p>${d.desc}</p>
+   <div class="card-foot"><span>${d.tag}</span><strong>${d.time}</strong></div>
+   <a class="guide-cta" href="${guide.href}">${guide.label} ↗</a>
+  </div>
+ </article>`;
+}
+function render(){
+ const q=searchEl.value.trim().toLowerCase(),p=provinceEl.value,c=categoryEl.value||quickType;
+ const found=destinations.filter(d=>(!p||d.province===p)&&(!c||d.type===c)&&(!q||[d.name,d.province,d.type,d.desc,d.tag].join(" ").toLowerCase().includes(q)));
+ cardsEl.innerHTML=found.length?found.map(card).join(""):`<div class="no-results"><h3>No places found</h3><p>Try another search or clear a filter to explore more of Nepal.</p></div>`;
+ queueDestinationPhotos();
+ countEl.textContent=`Showing ${found.length} ${found.length===1?"destination":"destinations"} · ${destinations.length} places in this directory`;
+ document.querySelectorAll(".chip").forEach(b=>b.classList.toggle("active",b.dataset.type===quickType));
+}
+searchEl.addEventListener("input",render);provinceEl.addEventListener("change",render);categoryEl.addEventListener("change",()=>{quickType="";render()});
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{quickType=b.dataset.type;categoryEl.value="";render()}));
+document.querySelectorAll(".province").forEach(b=>b.addEventListener("click",()=>{provinceEl.value=b.dataset.province;document.getElementById("find").scrollIntoView({behavior:"smooth"});render()}));
+
+// Destination-specific image lookup through Wikimedia Commons.
+// Commons search results are linked for attribution; image lookup is limited to
+// visible cards and throttled so the page does not fire dozens of requests at once.
+const photoCache = new Map();
+const photoQueue = [];
+let photoWorkers = 0;
+const PHOTO_WORKERS = 3;
+
+function queueDestinationPhotos(){
+ document.querySelectorAll(".place-card .photo-art").forEach(art=>{
+  const key=decodeURIComponent(art.dataset.photoKey||"");
+  if(!key || art.dataset.queued==="1") return;
+  art.dataset.queued="1";
+  photoQueue.push({key,art});
+ });
+ pumpPhotoQueue();
+}
+function pumpPhotoQueue(){
+ while(photoWorkers<PHOTO_WORKERS && photoQueue.length){
+  const job=photoQueue.shift();
+  photoWorkers++;
+  loadCommonsPhoto(job.key,job.art).finally(()=>{
+   photoWorkers--;
+   pumpPhotoQueue();
+  });
+ }
+}
+async function loadCommonsPhoto(place,art){
+ const img=art.querySelector(".destination-photo");
+ const source=art.querySelector(".photo-source");
+ try{
+  if(photoCache.has(place)){
+   const cached=photoCache.get(place);
+   if(cached) applyCommonsPhoto(cached,img,source);
+   return;
+  }
+  const query=`${place} Nepal`;
+  const url="https://commons.wikimedia.org/w/api.php?"+
+   new URLSearchParams({
+    action:"query",generator:"search",gsrsearch:query,gsrnamespace:"6",gsrlimit:"1",
+    prop:"imageinfo",iiprop:"url|extmetadata",iiurlwidth:"800",format:"json",origin:"*"
+   }).toString();
+  const response=await fetch(url);
+  if(!response.ok) throw new Error("Commons image request failed");
+  const data=await response.json();
+  const pages=data?.query?.pages?Object.values(data.query.pages):[];
+  const page=pages.find(p=>p.imageinfo&&p.imageinfo[0]&&p.imageinfo[0].thumburl);
+  if(!page){photoCache.set(place,null);return}
+  const info=page.imageinfo[0],meta=info.extmetadata||{};
+  const record={
+   thumb:info.thumburl,
+   page:info.descriptionurl||("https://commons.wikimedia.org/wiki/"+encodeURIComponent(page.title).replace(/%20/g,"_")),
+   title:page.title||"Wikimedia Commons image",
+   author:(meta.Artist?.value||meta.Credit?.value||"").replace(/<[^>]*>/g," ").trim(),
+   license:meta.LicenseShortName?.value||"license details"
+  };
+  photoCache.set(place,record);
+  applyCommonsPhoto(record,img,source);
+ }catch(error){
+  // Keep the colored illustration fallback if an image cannot be fetched.
+  console.info("Destination photo unavailable:",place);
+ }
+}
+function applyCommonsPhoto(record,img,source){
+ img.src=record.thumb;
+ img.onload=()=>img.classList.add("loaded");
+ img.onerror=()=>{img.classList.remove("loaded");img.removeAttribute("src")};
+ source.href=record.page;
+ source.title=`${record.title}${record.author?" · "+record.author:""} · ${record.license}`;
+ source.hidden=false;
+ source.textContent="Photo source ↗";
+}
+
+render();
+queueDestinationPhotos();
+</script>
+</body>
+</html>

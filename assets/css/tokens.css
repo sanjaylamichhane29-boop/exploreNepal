@@ -1,0 +1,12 @@
+:root {
+  color-scheme: light;
+  --ink: #17211f; --muted: #68736f; --paper: #f7f8f6; --white: #fff;
+  --green: #174b3d; --green-dark: #10372d; --lime: #c8dc8a; --line: #e2e7e2;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "DM Sans", Arial, sans-serif; --display: "Manrope", Arial, sans-serif;
+  --container: 1200px; --radius: 5px; --shadow: 0 18px 55px rgba(16,40,31,.12);
+}
+[data-theme="dark"] {
+  color-scheme: dark; --ink: #edf2ee; --muted: #aab6af; --paper: #111a17;
+  --white: #1a2621; --green: #a6c9a9; --green-dark: #d8e7d9; --lime: #d2e6a0; --line: #2b3932;
+}

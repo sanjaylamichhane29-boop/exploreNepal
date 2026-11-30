@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Nepal's living culture and heritage: festivals, communities, languages, food, music, dance, rituals, architecture and traditions.">
+<title>Culture & Heritage | Explore Nepal</title>
+<style>
+:root{--ink:#17231e;--muted:#65736b;--paper:#f7f5ef;--white:#fff;--green:#174b3a;--green2:#28664e;--gold:#d5a64b;--line:#e7e4da;--soft:#edf2ec;--shadow:0 18px 50px #17231e12}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}a{color:inherit}button,input{font:inherit}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#f7f5efeF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:-.04em;text-decoration:none;font-size:1.2rem}.brand span{color:var(--green2)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#46554c;font-size:.9rem;font-weight:650}.navlinks a:hover{color:var(--green2)}.menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.hero{position:relative;isolation:isolate;overflow:hidden;color:white;background:linear-gradient(90deg,#10291feF 0%,#10291ec9 48%,#10291e44 100%),url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkNu1zaCAp-P3BtCHUJ0fQkJU7RFG1mVxTfakMEhTNQ&s=10') center 43%/cover;min-height:560px;display:flex;align-items:center}.hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,var(--paper));z-index:-1}.hero-content{padding:90px 0 115px;max-width:760px}.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.17em;font-size:.73rem;font-weight:800;color:#f1ce83}.eyebrow:before{content:"";width:28px;height:2px;background:var(--gold)}h1{font-size:clamp(3rem,7vw,6rem);line-height:.98;letter-spacing:-.065em;margin:24px 0}h1 em{font-family:Georgia,serif;font-weight:500;color:#f1ce83}.hero p{font-size:1.12rem;max-width:650px;color:#e3eae4}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;border-radius:999px;padding:12px 19px;text-decoration:none;font-weight:750;border:1px solid #ffffff66}.btn.primary{background:#f1ce83;color:#1d3026;border-color:#f1ce83}.btn.ghost{color:white}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:64px 0 48px}.intro h2,.section-head h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;letter-spacing:-.05em;margin:10px 0 16px}.intro p{color:var(--muted);margin:0 0 12px}.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:white;border:1px solid var(--line);border-radius:18px;padding:20px}.stat strong{display:block;font-size:2rem;line-height:1.1;color:var(--green)}.stat small{color:var(--muted)}
+.section{padding:62px 0}.section.alt{background:#eeeee6}.section-head{max-width:760px;margin-bottom:30px}.section-head p{color:var(--muted);margin:0}.kicker{color:var(--green2);font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:850}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 4px 20px #17231e05}.card .symbol{font-size:1.65rem}.card h3{margin:8px 0 6px;font-size:1.12rem;letter-spacing:-.02em}.card p{color:var(--muted);font-size:.93rem;margin:0}.tag{display:inline-block;margin:10px 5px 0 0;padding:4px 9px;border-radius:99px;background:var(--soft);color:var(--green);font-size:.72rem;font-weight:750}
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}.feature img{width:100%;height:360px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}.feature h3{font-size:1.8rem;line-height:1.15;margin:0 0 12px}.feature p{color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.search{flex:1;min-width:220px;padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:white;outline-color:var(--green2)}.filter{padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:white;color:var(--ink);cursor:pointer;font-weight:700}.filter.active{background:var(--green);color:white;border-color:var(--green)}.festival-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.festival{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.festival-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.festival h3{font-size:1.02rem;margin:0}.when{font-size:.72rem;color:var(--green2);font-weight:800;background:var(--soft);border-radius:99px;padding:4px 8px;white-space:nowrap}.festival p{font-size:.88rem;color:var(--muted);margin:9px 0 0}.festival .who{font-size:.76rem;color:#7b6540;font-weight:750;margin-top:10px}.no-results{display:none;padding:25px;background:white;border-radius:14px;color:var(--muted)}
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.month{background:white;border:1px solid var(--line);border-radius:14px;padding:16px}.month b{color:var(--green);display:block;margin-bottom:5px}.month p{font-size:.86rem;color:var(--muted);margin:0}
+.community-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.community{background:white;border:1px solid var(--line);border-radius:16px;padding:19px}.community h3{margin:0 0 5px}.community p{font-size:.88rem;color:var(--muted);margin:0}.community small{display:block;color:#8a6a31;font-weight:750;margin-top:10px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}.list-card{background:white;border:1px solid var(--line);border-radius:16px;padding:23px}.list-card h3{margin:0 0 12px}.list-card ul{padding-left:20px;margin:0;color:var(--muted)}.list-card li{margin:7px 0}
+.note{border-left:4px solid var(--gold);background:#fff9e9;padding:17px 20px;border-radius:0 14px 14px 0;color:#655638;margin-top:22px;font-size:.9rem}
+.heritage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.heritage{overflow:hidden;border-radius:16px;background:white;border:1px solid var(--line)}.heritage img{width:100%;height:165px;object-fit:cover;display:block}.heritage div{padding:17px}.heritage h3{margin:0 0 5px}.heritage p{font-size:.86rem;color:var(--muted);margin:0}
+footer{background:#132b22;color:#dce6de;padding:45px 0 25px}.footer-inner{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.footer-inner p{max-width:540px;color:#aebdb3;font-size:.9rem}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a{color:#e7d3a7;text-decoration:none;font-size:.88rem}.copyright{border-top:1px solid #ffffff22;margin-top:30px;padding-top:18px;color:#9eafa4;font-size:.8rem}
+.backtop{position:fixed;right:18px;bottom:18px;border:0;background:var(--green);color:white;width:44px;height:44px;border-radius:50%;font-size:1.2rem;box-shadow:var(--shadow);cursor:pointer;display:none}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--paper);padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.intro,.feature{grid-template-columns:1fr}.grid,.festival-grid,.community-grid,.heritage-grid{grid-template-columns:repeat(2,1fr)}.months{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1180px)}.hero{min-height:520px}.hero-content{padding:75px 0 100px}.intro{padding-top:40px}.grid,.festival-grid,.community-grid,.heritage-grid,.two-col{grid-template-columns:1fr}.months{grid-template-columns:repeat(2,1fr)}.feature img{height:250px}.section{padding:46px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="index.html">EXPLORE <span>NEPAL</span></a>
+  <nav class="navlinks" id="navlinks">
+   <a href="index.html">Home</a><a href="#festivals">Festivals</a><a href="#communities">Communities</a><a href="#living-heritage">Living Heritage</a><a href="#food">Food & Dress</a><a href="#heritage-sites">Heritage Sites</a>
+  </nav>
+  <button class="menu" id="menu" aria-label="Toggle navigation">☰ Menu</button>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-content">
+  <div class="eyebrow">Culture · Identity · Living Heritage</div>
+  <h1>Meet the<br><em>Traditions</em></h1>
+  <p>From the living courtyards of the Kathmandu Valley to the high Himalayan settlements and the Tharu villages of the plains, Nepal's culture is a story told through people, languages, festivals, food, faith, music and memory.</p>
+  <div class="hero-actions"><a class="btn primary" href="#festivals">Explore the festivals ↓</a><a class="btn ghost" href="#communities">Discover communities</a></div>
+ </div>
+</section>
+<div class="wrap">
+ <section class="intro">
+  <div><div class="kicker">A country of many identities</div><h2>One country.<br>Many ways of belonging.</h2>
+   <p>Nepal is home to a remarkable range of communities and cultural practices. Traditions differ from valley to valley, from the mountains to the plains, and from one family or faith to another. There is no single way to be Nepali.</p>
+   <p>Some customs are shared widely; others are rooted in a particular language, place, clan, religion or community. This page introduces major traditions while recognising that every list is only a beginning.</p>
+  </div>
+  <div class="stat-grid">
+   <div class="stat"><strong>125+</strong><small>Ethnic / caste groups reported in national census classifications</small></div>
+   <div class="stat"><strong>123+</strong><small>Mother tongues recorded in Nepal's 2021 census</small></div>
+   <div class="stat"><strong>7</strong><small>Provinces with distinct local cultural landscapes</small></div>
+   <div class="stat"><strong>All year</strong><small>Festivals, jatras and seasonal observances</small></div>
+  </div>
+ </section>
+</div>
+
+<section class="section alt" id="festivals">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">The festival calendar</div><h2>Celebrations throughout the year</h2><p>Nepal's festival calendar follows several systems, including the Bikram Sambat, lunar calendars and the Islamic calendar. Dates can shift each year. Some celebrations are nationwide, while others are especially important to particular communities and places.</p></div>
+  <div class="controls">
+   <input class="search" id="festivalSearch" type="search" placeholder="Search a festival, month or community…" aria-label="Search festivals">
+   <button class="filter active" data-filter="all">All festivals</button><button class="filter" data-filter="Hindu">Hindu traditions</button><button class="filter" data-filter="Buddhist">Buddhist traditions</button><button class="filter" data-filter="Indigenous">Indigenous communities</button><button class="filter" data-filter="Islamic">Islamic</button><button class="filter" data-filter="Christian">Christian</button><button class="filter" data-filter="Newar">Newar / Jatra</button>
+  </div>
+ 
+  <div class="festival-grid" id="festivalGrid">
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Maghe+Sankranti+%2F+Maghi%0D%0A&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDh7xBycac3-62QKh0aYiolVbuns4Q%3A1796026298410&ei=ui8Na_nKGIOWhvcPx_30UA&ved=2ahUKEwj5j5isn6-YAxUDi-EIHcc-HQoQ4dUDegQIBhAN&uact=5&oq=Maghe+Sankranti+%2F+Maghi%0D%0A&gs_lp=Egtnd3Mtd2l6LWltZyIYTWFnaGUgU2Fua3JhbnRpIC8gTWFnaGkKMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnMgoQIxjJAhjqAhgnSPcWULoMWLoMcAF4AJABAJgBAKABAKoBALgBA8gBAPgBAfgBApgCAaACCagCCpgDCeIDBRIBMSBAkgcBMaAHALIHALgHAMIHAzItMcgHBoAIAQ&sclient=gws-wiz-img"> <h3>Maghe Sankranti / Maghi</h3> </a><span class="when">Magh – January</span></div>
+    <p>Marks the seasonal transition. Families eat foods such as sesame, molasses, yam and ghee. Maghi is especially important as a New Year celebration for many Tharu communities.</p> 
+    <div class="who">Communities: widely observed; especially Tharu, Magar and others</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Saraswati+Puja+%2F+Basanta+Panchami&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDixtBfMmRAY2hdwbjJ59EaSpIcWJw%3A1796027935204&ei=HzYNa5ftC-rjseMPkMsW&ved=2ahUKEwjX-NW4pa-YAxXqcWwGHZClBQAQ4dUDegQIBhAN&uact=5&oq=Saraswati+Puja+%2F+Basanta+Panchami&gs_lp=Egtnd3Mtd2l6LWltZyIhU2FyYXN3YXRpIFB1amEgLyBCYXNhbnRhIFBhbmNoYW1pSJERUK4KWK4KcAF4AJABAJgBjAGgAYwBqgEDMC4xuAEDyAEA-AEB-AECmAIBoAIPqAIKwgIKECMYyQIY6gIYJ5gDDpIHATGgBwyyBwC4BwDCBwMzLTHIBwyACAE&sclient=gws-wiz-img"><h3>Saraswati Puja / Basanta Panchami</h3> </a><span class="when">Magh–Falgun – January–March</span></div>
+    <p>Honours Saraswati, associated with learning, music and the arts. Students and educational institutions offer prayers, books and instruments.</p>
+    <div class="who">Communities: Hindu communities, schools and learners</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Maha+Shivaratri&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiIlPv1qxsMQLBxZwM0HG7vevZKbg%3A1796027976997&ei=SDYNa6azPOO6seMPt77noQo&ved=2ahUKEwim98zMpa-YAxVjXWwGHTffOaQQ4dUDegQIBhAN&uact=5&oq=Maha+Shivaratri&gs_lp=Egtnd3Mtd2l6LWltZyIPTWFoYSBTaGl2YXJhdHJpMgoQABiABBiKBRhDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESOMPUO8IWO8IcAF4AJABAJgBoQGgAaEBqgEDMC4xuAEDyAEA-AEB-AECmAICoAK1AagCCsICChAjGMkCGOoCGCeYAwuSBwMxLjGgB88EsgcDMC4xuAeqAcIHBTItMS4xyAcOgAgB&sclient=gws-wiz-img"><h3>Maha Shivaratri</h3> </a><span class="when">Falgun – February–March</span></div>
+    <p>A night of devotion to Shiva, observed with fasting, prayer and visits to Shiva shrines. Pashupatinath in Kathmandu draws large numbers of pilgrims.</p>
+    <div class="who">Communities: Hindu devotees across Nepal</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Holi+%2F+Fagu+Purnima&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiQrKKI6ytdGFihSilHDy-DWGFHfw%3A1796028009960&ei=aTYNa5mKOu7vseMPw86F4A0&ved=2ahUKEwjZ4qjcpa-YAxXud2wGHUNnAdwQ4dUDegQIBhAN&uact=5&oq=Holi+%2F+Fagu+Purnima&gs_lp=Egtnd3Mtd2l6LWltZyITSG9saSAvIEZhZ3UgUHVybmltYTIEEAAYHjIGEAAYBRgeSM0OUNgIWNgIcAF4AJABAJgBlAGgAZQBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKhAagCCsICChAjGMkCGOoCGCeYAweSBwMxLjGgB2myBwMwLjG4B5oBwgcDMi0yyAcJgAgB&sclient=gws-wiz-img"><h3>Holi / Fagu Purnima</h3> </a><span class="when">Falgun–Chaitra – February–April</span></div>
+    <p>The spring festival of colours, celebrated with coloured powder, water, music and gatherings. The date differs between the hills and the Terai in some years.</p>
+    <div class="who">Communities: widely celebrated across Nepal</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=+Nepali+Festival+Ghode+Jatra+&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDi_mo_1_1dJiTIlZGAjm7YeFnaRHQ%3A1796028053081&ei=lTYNa4y6BM3dseMP79qb4A4&ved=2ahUKEwjM2PDwpa-YAxXNbmwGHW_tBuwQ4dUDegQIBhAN&uact=5&oq=+Nepali+Festival+Ghode+Jatra+&gs_lp=Egtnd3Mtd2l6LWltZyIdIE5lcGFsaSBGZXN0aXZhbCBHaG9kZSBKYXRyYSBImLoBUOIZWKyzAXAMeACQAQCYAawBoAGJIaoBBDAuMjm4AQPIAQD4AQGYAh-gApYXwgIHECMYyQIYJ8ICBhAAGAcYHsICBRAAGIAEwgIEEAAYHsICBhAAGAgYHsICBhAAGAUYHsICCBAAGAgYBxgemAMAiAYBkgcFMTIuMTmgB8J7sgcEMC4xObgHyxbCBwQyLTMxyAeEAYAIAQ&sclient=gws-wiz-img"><h3>Ghode Jatra</h3> </a><span class="when">Chaitra – March–April</span></div>
+    <p>A Kathmandu Valley horse festival with equestrian displays and public celebrations, traditionally associated with warding off evil spirits.</p>
+    <div class="who">Place: Kathmandu Valley</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Ram+Navami&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDi9PO2wFLanuTxW_yTNqaTca45zAA%3A1796028080748&ei=sDYNa5SBLcqdseMPqY2H4Qc&ved=2ahUKEwiUmYn-pa-YAxXKTmwGHanGIXwQ4dUDegQIBhAN&uact=5&oq=Ram+Navami&gs_lp=Egtnd3Mtd2l6LWltZyIKUmFtIE5hdmFtaTIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIKEAAYgAQYigUYQzIFEAAYgARI_gxQlghYlghwAXgAkAEAmAGmAaABpgGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgAr8BqAIKwgIKECMYyQIY6gIYJ5gDDZIHAzEuMaAH2ASyBwMwLjG4B7IBwgcDMy0yyAcSgAgB&sclient=gws-wiz-img"><h3>Ram Navami</h3> </a><span class="when">Chaitra – March–April</span></div>
+    <p>Celebrates the birth of Lord Rama. Devotees visit temples, recite sacred stories and take part in prayers.</p>
+    <div class="who">Communities: Hindu communities</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Bisket+Jatra&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjx2tUvF_Fw4TbOuAjbkpEDj1bLJQ%3A1796028108897&ei=zDYNa96mNuSZnesPsJij4AM&ved=2ahUKEwjevL-Lpq-YAxXkTGcHHTDMCDwQ4dUDegQIBhAN&uact=5&oq=Bisket+Jatra&gs_lp=Egtnd3Mtd2l6LWltZyIMQmlza2V0IEphdHJhMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjgDVCaCFiaCHABeACQAQCYAZcBoAGXAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACrAGoAgrCAgoQIxjJAhjqAhgnmAMLkgcDMS4xoAe7BLIHAzAuMbgHoQHCBwUyLTEuMcgHD4AIAQ&sclient=gws-wiz-img"><h3>Bisket Jatra</h3> </a><span class="when">Chaitra–Baishakh – March–May</span></div>
+    <p>Bhaktapur's dramatic New Year chariot and pole festival, with neighbourhood processions, ritual performances and community participation.</p>
+    <div class="who">Place: Bhaktapur; Newar tradition</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Nepali+New+Year&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjV-Ls5aQDbFL0QSe7sC3orTO0vAg%3A1796028134714&ei=5jYNa56NK_26seMPytXn8Ak&ved=2ahUKEwiemOeXpq-YAxV9XWwGHcrqGZ4Q4dUDegQIBhAN&uact=5&oq=Nepali+New+Year&gs_lp=Egtnd3Mtd2l6LWltZyIPTmVwYWxpIE5ldyBZZWFyMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESLoOUKwIWKwIcAF4AJABAJgBmAGgAZgBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKqAagCCsICChAjGMkCGOoCGCeYAwqSBwMxLjGgB6kEsgcDMC4xuAegAcIHAzItMsgHDIAIAQ&sclient=gws-wiz-img"><h3>Nepali New Year</h3> </a><span class="when">Baishakh – April</span></div>
+    <p>Begins the new year of the Bikram Sambat calendar. People exchange greetings, visit family and celebrate in public spaces and local jatras.</p>
+    <div class="who">Communities: nationwide</div>
+  </article>
+
+  <article class="festival" data-category="Buddhist">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Buddha+Jayanti&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhJOUuToA93PrQjSEletDoIFZeWeQ%3A1796028161511&ei=ATcNa9nXHoGYseMP5v2b2AQ&ved=2ahUKEwiZ3Mqkpq-YAxUBTGwGHeb-BksQ4dUDegQIBhAN&uact=5&oq=Buddha+Jayanti&gs_lp=Egtnd3Mtd2l6LWltZyIOQnVkZGhhIEpheWFudGkyBRAAGIAEMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEirEFD1CFj1CHABeACQAQCYAbwBoAG8AaoBAzAuMbgBA8gBAPgBAfgBApgCAqAC0wGoAgrCAgoQIxjJAhjqAhgnmAMNkgcDMS4xoAfmBLIHAzAuMbgHxgHCBwUyLTEuMcgHEoAIAQ&sclient=gws-wiz-img"><h3>Buddha Jayanti</h3> </a><span class="when">Baishakh – April–May</span></div>
+    <p>Commemorates the birth, enlightenment and passing of Gautama Buddha. Monasteries, stupas and Lumbini become important centres of prayer and pilgrimage.</p>
+    <div class="who">Communities: Buddhist communities; respected widely</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Rato+Machhindranath+Jatra&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDimDDwBUHl02VNiFKXfO4QlWhsV7w%3A1796028193956&ei=ITcNa8z1OYeOseMP1uqFgQI&ved=2ahUKEwiMioe0pq-YAxUHR2wGHVZ1ISAQ4dUDegQIBhAN&uact=5&oq=Rato+Machhindranath+Jatra&gs_lp=Egtnd3Mtd2l6LWltZyIZUmF0byBNYWNoaGluZHJhbmF0aCBKYXRyYTIFEAAYgAQyBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBhAAGAUYHkjiDVDuB1juB3ABeACQAQCYAYgBoAGIAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACnwGoAgrCAgoQIxjJAhjqAhgnmAMNkgcDMS4xoAe1BbIHAzAuMbgHkgHCBwUyLTEuMcgHEIAIAQ&sclient=gws-wiz-img"><h3>Rato Machhindranath Jatra</h3> </a><span class="when">Baishakh–Ashadh – April–July</span></div>
+    <p>A major, extended chariot festival in the Kathmandu Valley, especially Lalitpur. The procession is connected with rain, harvest hopes and the local religious life of the city.</p>
+    <div class="who">Place: Lalitpur; Newar Buddhist-Hindu traditions</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Ubhauli+%2F+Sakela&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjDo4tJ96lvhWvXbw7d8qlH4I-KDw%3A1796028215555&ei=NzcNa460IYGhnesPyfmQmAI&ved=2ahUKEwjOq62-pq-YAxWBUGcHHck8BCMQ4dUDegQIBhAN&uact=5&oq=Ubhauli+%2F+Sakela&gs_lp=Egtnd3Mtd2l6LWltZyIQVWJoYXVsaSAvIFNha2VsYTIGEAAYHhgKMgQQABgeMgQQABgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgIGB5IpA9Q6AlY6AlwAXgAkAEAmAGcAaABnAGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgArYBqAIKwgIKECMYyQIY6gIYJ5gDEZIHAzEuMaAH2QSyBwMwLjG4B6QBwgcFMi0xLjHIBxGACAE&sclient=gws-wiz-img"><h3>Ubhauli / Sakela</h3></a><span class="when">Baishakh–Jestha – April–June</span></div>
+    <p>Kirat communities welcome the seasonal movement towards higher pastures and fields, pray for good crops and perform Sakela dances in circles.</p>
+    <div class="who">Communities: Rai, Limbu, Sunuwar, Yakkha and related Kirat groups</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Bhume+%2F+Bhunya&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgIcgXYLtCCms0BlZJbGUPDyWk03g%3A1796028237976&ei=TTcNa-f1OoCZseMPv8SE6QI&ved=2ahUKEwin0IXJpq-YAxWATGwGHT8iIS0Q4dUDegQIBhAN&uact=5&oq=Bhume+%2F+Bhunya&gs_lp=Egtnd3Mtd2l6LWltZyIOQmh1bWUgLyBCaHVueWFIjg9Q4AhY4AhwAXgAkAEAmAGJAaABiQGqAQMwLjG4AQPIAQD4AQH4AQKYAgGgAgioAgrCAgoQIxjJAhjqAhgnmAMIkgcBMaAHDLIHALgHAMIHAzItMcgHBYAIAQ&sclient=gws-wiz-img"><h3>Bhume / Bhunya</h3> </a><span class="when">Jestha–Ashadh – May–July</span></div>
+    <p>A nature- and land-centred festival with worship, community gatherings, music and dance, connected with protection of the land and agricultural well-being.</p>
+    <div class="who">Communities: especially Magar communities in western hill regions</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Asar+15+%2F+Ropain+Day&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDigai6_SYQxiaqrNnKfXUW1gujW_A%3A1796028262443&ei=ZjcNa6S_Gt-OseMPxYHY0QM&ved=2ahUKEwikitvUpq-YAxVfR2wGHcUANjoQ4dUDegQIBhAN&uact=5&oq=Asar+15+%2F+Ropain+Day&gs_lp=Egtnd3Mtd2l6LWltZyIUQXNhciAxNSAvIFJvcGFpbiBEYXlIhgxQywVYywVwAXgAkAEAmAGDAaABgwGqAQMwLjG4AQPIAQD4AQH4AQKYAgGgAgyoAgrCAgoQIxjJAhjqAhgnmAMMkgcBMaAHDLIHALgHAMIHAzMtMcgHCYAIAQ&sclient=gws-wiz-img"><h3>Asar 15 / Ropain Day</h3> </a><span class="when">Ashadh – June–July</span></div>
+    <p>Celebrates the rice-planting season. People plant rice in muddy fields, sing Asare songs and share dahi-chiura. It is both an agricultural tradition and a public celebration.</p>
+    <div class="who">Communities: farming communities nationwide</div>
+  </article>
+
+  <article class="festival" data-category="Buddhist">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Guru+Purnima&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgFtUAa-u9lN021IjgA97J04kF-Dw%3A1796028284690&ei=fDcNa5LLKY2QseMP2ICbiQY&ved=2ahUKEwiS-ajfpq-YAxUNSGwGHVjAJmEQ4dUDegQIBhAN&uact=5&oq=Guru+Purnima&gs_lp=Egtnd3Mtd2l6LWltZyIMR3VydSBQdXJuaW1hMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARItQxQsQdYsQdwAXgAkAEAmAGlAaABpQGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgArwBqAIKwgIKECMYyQIY6gIYJ5gDDZIHAzEuMaAH1wSyBwMwLjG4B68BwgcFMi0xLjHIBxCACAE&sclient=gws-wiz-img"><h3>Guru Purnima</h3></a><span class="when">Ashadh – June–July</span></div>
+    <p>A day to honour teachers and spiritual guides. Students express gratitude to their teachers and disciples pay respect to gurus.</p>
+    <div class="who">Communities: observed across several religious traditions</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"><a href="https://www.google.com/search?q=Naag+Panchami&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhubbvu7bUFWGhVpxNc_huCP2OHXw%3A1796028306335&ei=kjcNa-z_E7y6seMPtPq4uQo&ved=2ahUKEwjskNLppq-YAxU8XWwGHTQ9LqcQ4dUDegQIBhAN&uact=5&oq=Naag+Panchami&gs_lp=Egtnd3Mtd2l6LWltZyINTmFhZyBQYW5jaGFtaTIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLSOENUMEGWMEGcAF4AJABAJgBtwGgAbcBqgEDMC4xuAEDyAEA-AEB-AECmAICoALQAagCCsICChAjGMkCGOoCGCeYAw-SBwMxLjGgB-0HsgcDMC4xuAfAAcIHBTItMS4xyAcSgAgB&sclient=gws-wiz-img"><h3>Naag Panchami</h3> </a><span class="when">Shrawan – July–August</span></div>
+    <p>Serpents are honoured through household and temple rituals. The observance reflects the place of nature and serpent deities in local belief.</p>
+    <div class="who">Communities: Hindu communities</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Janai+Purnima+%2F+Raksha+Bandhan&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjFbgXqIxHfNLLAVLrJrtj5CysCuQ%3A1796028329130&ei=qTcNa-27B5WbnesPz9-IaQ&ved=2ahUKEwittMH0pq-YAxWVTWcHHc8vIg0Q4dUDegQIBhAN&uact=5&oq=Janai+Purnima+%2F+Raksha+Bandhan&gs_lp=Egtnd3Mtd2l6LWltZyIeSmFuYWkgUHVybmltYSAvIFJha3NoYSBCYW5kaGFuMgQQABgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeMgYQABgIGB5IwA5Q8AdY8AdwAXgAkAEAmAGHAaABhwGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgApcBqAIKwgIKECMYyQIY6gIYJ5gDBpIHAzEuMaAH5wWyBwMwLjG4B5EBwgcDMi0yyAcLgAgB&sclient=gws-wiz-img"><h3>Janai Purnima / Raksha Bandhan</h3> </a><span class="when">Shrawan – July–August</span></div>
+    <p>Many Hindu men renew the sacred thread, while people receive a protective thread (doro). Raksha Bandhan is also marked by tying rakhi between siblings.</p>
+    <div class="who">Communities: Hindu communities; regional variations</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"><a href="https://www.google.com/search?q=Gunla&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiYtvFTrZzV4D0kJ1ChfU3BlG7Srw%3A1796028355144&ei=wzcNa4qjCKygseMPupixwQw&ved=2ahUKEwjKkPWAp6-YAxUsUGwGHTpMLMgQ4dUDegQIBhAN&uact=5&oq=Gunla&gs_lp=Egtnd3Mtd2l6LWltZyIFR3VubGEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESJYMUIsGWIsGcAF4AJABAJgBigGgAYoBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKgAagCCsICChAjGMkCGOoCGCeYAw2SBwMxLjGgB5wEsgcDMC4xuAeTAcIHBTItMS4xyAcPgAgB&sclient=gws-wiz-img"><h3>Gunla</h3></a><span class="when">Shrawan – July–August</span></div>
+    <p>A sacred month in Newar Buddhist tradition, marked by devotional music, visits to Buddhist shrines and observances by devotees.</p>
+    <div class="who">Communities: Newar Buddhists, Kathmandu Valley</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Gai+Jatra+%2F+Sa+Paru&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiraKl-YAjukQWzMaNDvbUO0FBC9Q%3A1796028375465&ei=1zcNa4nWG5qPseMP5qeeoQ8&ved=2ahUKEwjJnc2Kp6-YAxWaR2wGHeaTJ_QQ4dUDegQIBhAN&uact=5&oq=Gai+Jatra+%2F+Sa+Paru&gs_lp=Egtnd3Mtd2l6LWltZyITR2FpIEphdHJhIC8gU2EgUGFydUixEFDeCVjeCXABeACQAQCYAbkBoAG5AaoBAzAuMbgBA8gBAPgBAfgBApgCAaACEKgCCsICChAjGMkCGOoCGCeYAxCSBwExoAcMsgcAuAcAwgcDMy0xyAcKgAgB&sclient=gws-wiz-img"><h3>Gai Jatra / Sa Paru</h3> </a><span class="when">Bhadra – August–September</span></div>
+    <p>Families who have lost loved ones take part in processions. Humour, satire, music and community performance help people remember the dead and face grief.</p>
+    <div class="who">Communities: especially Newar communities</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Krishna+Janmashtami&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDh0HP8oU6OiHRXew5qpn-A7hmGAGg%3A1796028399828&ei=7zcNa-GOMvn5seMPzP-U8QM&ved=2ahUKEwihwpyWp6-YAxX5fGwGHcw_JT4Q4dUDegQIBhAN&uact=5&oq=Krishna+Janmashtami&gs_lp=Egtnd3Mtd2l6LWltZyITS3Jpc2huYSBKYW5tYXNodGFtaTIKEAAYgAQYigUYQzIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjqDlCPCFiPCHABeACQAQCYAckBoAHJAaoBAzItMbgBA8gBAPgBAfgBApgCAqAC2AGoAgrCAgoQIxjJAhjqAhgnmAMHkgcFMS4wLjGgB58FsgcDMi0xuAfRAcIHAzItMsgHCoAIAQ&sclient=gws-wiz-img"><h3>Krishna Janmashtami</h3> </a><span class="when">Bhadra – August–September</span></div>
+    <p>Celebrates the birth of Krishna with devotional singing, fasting and visits to temples such as Krishna Mandir in Patan.</p>
+    <div class="who">Communities: Hindu devotees</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Teej&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjrQFXEg9VNBfiBxnpQPo_zt0u-OQ%3A1796028418316&ei=AjgNa_bOEqyNnesP-LzR4A8&ved=2ahUKEwj214Sfp6-YAxWsRmcHHXheFPwQ4dUDegQIBhAN&uact=5&oq=Teej&gs_lp=Egtnd3Mtd2l6LWltZyIEVGVlajIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIFEAAYgAQyBRAAGIAEMgoQABiABBiKBRhDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARIlw5QnwhYnwhwAXgAkAEAmAG3AaABtwGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgAsoBqAIKwgIKECMYyQIY6gIYJ5gDCZIHAzEuMaAHiASyBwMwLjG4B8ABwgcDMi0yyAcMgAgB&sclient=gws-wiz-img"><h3>Teej</h3> </a><span class="when">Bhadra – August–September</span></div>
+    <p>Women gather for songs, dancing, family visits and fasting or prayers. Practices and meanings vary; many also use the occasion to share stories and strengthen social bonds.</p>
+    <div class="who">Communities: especially Hindu women; nationwide variations</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Indra+Jatra+%2F+Yenya&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDisLZZMmUxDeqjfuHDDySA01viPPw%3A1796028446492&ei=HjgNa8C7HaLRwcsP7P2igA8&ved=2ahUKEwjAwrysp6-YAxWiaHADHey-CPAQ4dUDegQIBhAN&uact=5&oq=Indra+Jatra+%2F+Yenya&gs_lp=Egtnd3Mtd2l6LWltZyITSW5kcmEgSmF0cmEgLyBZZW55YTIEEAAYHjIEEAAYHki-DFDIBljIBnABeACQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACoQGoAgrCAgoQIxjJAhjqAhgnmAMIkgcDMS4xoAdmsgcDMC4xuAeYAcIHAzItMsgHCoAIAQ&sclient=gws-wiz-img"><h3>Indra Jatra / Yenya</h3> </a><span class="when">Bhadra–Ashwin – August–October</span></div>
+    <p>Kathmandu's major festival of masked dances, chariot processions, the display of the living goddess Kumari and rituals honouring Indra and Bhairava.</p>
+    <div class="who">Place: Kathmandu; Newar tradition</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Jitiya&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhTbnz86HR1X3dFIkSPjHjiv82pSA%3A1796028467115&ei=MzgNa5fDBq-RseMP2Iyl8Ak&ved=2ahUKEwjXqKe2p6-YAxWvSGwGHVhGCZ4Q4dUDegQIBhAN&uact=5&oq=Jitiya&gs_lp=Egtnd3Mtd2l6LWltZyIGSml0aXlhMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjTIFDmEVjmEXABeACQAQCYAZABoAGQAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACpwGoAgrCAgoQIxjJAhjqAhgnmAMOkgcDMS4xoAecBLIHAzAuMbgHmQHCBwUyLTEuMcgHEIAIAQ&sclient=gws-wiz-img"><h3>Jitiya</h3> </a><span class="when">Ashwin – September–October</span></div>
+    <p>A major fasting and prayer observance for the well-being of children, especially among Maithil and Tharu women, with local customs and songs.</p>
+    <div class="who">Communities: Maithil, Tharu and other Terai communities</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Dashain+%2F+Bada+Dashain&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgdoLDvTscIj4gVRsKnS73zplyDFg%3A1796028507961&ei=WzgNa_iYOv6MseMPocL3mAo&ved=2ahUKEwi4suTJp6-YAxV-RmwGHSHhHaMQ4dUDegQIBhAN&uact=5&oq=Dashain+%2F+Bada+Dashain&gs_lp=Egtnd3Mtd2l6LWltZyIWRGFzaGFpbiAvIEJhZGEgRGFzaGFpbkiNGVDnEVjnEXABeACQAQCYAZEBoAGRAaoBAzAuMbgBA8gBAPgBAfgBApgCAaACDagCCsICChAjGMkCGOoCGCeYAw2SBwExoAcMsgcAuAcAwgcDMy0xyAcJgAgB&sclient=gws-wiz-img"><h3>Dashain / Bada Dashain</h3> </a><span class="when">Ashwin – September–October</span></div>
+    <p>Nepal's major family festival for many communities. It includes Ghatasthapana, Jamara, worship of Durga, tika and blessings from elders, family reunions and community gatherings.</p>
+    <div class="who">Communities: widely celebrated; customs vary by family and region</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Tihar+%2F+Yamapanchak&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhB-_KGaRMz2rOLNmXJ0vOM_Er1mQ%3A1796028547033&ei=gzgNa-vAAbHgseMP3P-TyA0&ved=2ahUKEwirjrXcp6-YAxUxcGwGHdz_BNkQ4dUDegQIBhAN&uact=5&oq=Tihar+%2F+Yamapanchak&gs_lp=Egtnd3Mtd2l6LWltZyITVGloYXIgLyBZYW1hcGFuY2hhazIGEAAYCBgeSMoWUM8IWLARcAF4AJABAJgBrAGgAbYCqgEDMC4yuAEDyAEA-AEB-AECmAIDoALPAqgCCsICChAjGMkCGOoCGCeYAw-SBwMxLjKgB1SyBwMwLjK4B8ACwgcHMC4yLjAuMcgHEYAIAQ&sclient=gws-wiz-img"><h3>Tihar / Yamapanchak</h3> </a><span class="when">Kartik – October–November</span></div>
+    <p>A festival of lights and relationships, with days honouring crows, dogs, cows and oxen, worship of Lakshmi, decorated homes, Deusi-Bhailo songs and Bhai Tika.</p>
+    <div class="who">Communities: widely celebrated</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Udhauli&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjlER2LkmbxV4MUoNX9d2YjhrNBWw%3A1796028571376&ei=mzgNa_ivFvaMseMPsrq7sA8&ved=2ahUKEwi46YLop6-YAxV2RmwGHTLdDvYQ4dUDegQIBhAN&uact=5&oq=Udhauli&gs_lp=Egtnd3Mtd2l6LWltZyIHVWRoYXVsaTIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARIjQpQ_ARY_ARwAXgAkAEAmAGLAaABiwGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgAqYBqAIKwgIKECMYyQIY6gIYJ5gDD5IHAzEuMaAH4QSyBwMwLjG4B5YBwgcFMi0xLjHIBxWACAE&sclient=gws-wiz-img"><h3>Udhauli</h3> </a><span class="when">Mangsir – November–December</span></div>
+    <p>Kirat communities mark the seasonal movement down from higher areas as winter approaches. Sakela dances, offerings and community gatherings celebrate nature and the harvest.</p>
+    <div class="who">Communities: Rai, Limbu, Sunuwar, Yakkha and related Kirat groups</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=Yomari+Punhi&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjK9tHgd7OHl8njzd2V0Sj92MzOUQ%3A1796028599750&ei=tzgNa9ejLeObnesPmfSewQQ&ved=2ahUKEwiX28b1p6-YAxXjTWcHHRm6J0gQ4dUDegQIBhAN&uact=5&oq=Yomari+Punhi&gs_lp=Egtnd3Mtd2l6LWltZyIMWW9tYXJpIFB1bmhpMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB5I4BJQ1QxY1QxwAngAkAEAmAHFAaABxQGqAQMwLjG4AQPIAQD4AQH4AQKYAgOgAuEBqAIKwgIKECMYyQIY6gIYJ5gDCpIHBTIuMC4xoAeEBbIHAzItMbgH0AHCBwUyLTEuMsgHFIAIAQ&sclient=gws-wiz-img"><h3>Yomari Punhi</h3> </a><span class="when">Mangsir – November–December</span></div>
+    <p>Newar families prepare yomari, a steamed rice-flour delicacy, and give thanks for the harvest. The tradition is closely linked with food knowledge, songs and family participation.</p>
+    <div class="who">Communities: Newar communities, Kathmandu Valley</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=tamu+lhosar&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDikEzTmI1u5Xs-UIcMQDSIMT-OZNQ%3A1796028889086&ei=2TkNa6zYBOqeseMPh4OZkQk&oq=t&gs_lp=Egtnd3Mtd2l6LWltZyIBdCoHCAAYyQIYJzIHECMYyQIYJzIHECMYyQIYJzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBMg4QABiABBiKBRixAxiDATILEAAYgAQYsQMYgwFIuzlQ4ChY4ChwAXgAkAEAmAHDAaABwwGqAQMwLjG4AQHIAQD4AQGYAgKgAtQBqAIKwgIKECMYyQIY6gIYJ5gDCZIHBTEuMC4xoAe9BrIHAzItMbgHywHCBwMyLTLIBwyACAE&sclient=gws-wiz-img&sei=6DwNa_apO_qjhvcPltfj-QM"><h3>Tamu Lhosar</h3> </a><span class="when">Poush – December–January</span></div>
+    <p>The Gurung New Year, celebrated with family gatherings, traditional clothing, food, music and cultural programmes.</p>
+    <div class="who">Communities: Gurung / Tamu</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=sonam+lhosar&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDitPJmC2t568INoQnbMYGGECHU6Jw%3A1796029709377&ei=DT0Na6PAFvC1hvcP8Z3FqAs&oq=son&gs_lp=Egtnd3Mtd2l6LWltZyIDc29uKgcIABjJAhgnMgcQIxjJAhgnMg0QABiABBiKBRhDGLEDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMggQABiABBixA0isHVDYC1j1EHACeACQAQCYAd0BoAGBA6oBBTAuMS4xuAEByAEA-AEBmAIEoAKnA6gCCsICChAjGMkCGOoCGCeYAwyIBgGSBwUyLjEuMaAHsQqyBwUwLjEuMbgHlAPCBwUyLTIuMsgHGoAIAQ&sclient=gws-wiz-img"><h3>Sonam Lhosar</h3> </a><span class="when">Magh – January–February</span></div>
+    <p>Tamang New Year, observed with family visits, community feasts, music, dance and Buddhist prayers in many places.</p>
+    <div class="who">Communities: Tamang</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=gyalpo+lhosar&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgueSd5Afgaj4_9XQRnhgurKEZOuw%3A1796029716766&ei=FD0Na_unLtSqhvcP7c_caQ&oq=g&gs_lp=Egtnd3Mtd2l6LWltZyIBZyoHCAAYyQIYJzIHECMYyQIYJzIHECMYyQIYJzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzILEAAYgAQYsQMYgwEyCBAAGIAEGLEDMgsQABiABBixAxiDATIIEAAYgAQYsQMyCxAAGIAEGLEDGIMBMggQABiABBixA0iyEFCGA1iGA3ABeACQAQCYAZ4BoAGeAaoBAzAuMbgBAcgBAPgBAZgCAqACrwGoAgrCAgoQIxjJAhjqAhgnmAMKkgcDMS4xoAemBrIHAzAuMbgHpQHCBwMyLTLIBwyACAE&sclient=gws-wiz-img"><h3>Gyalpo Lhosar</h3> </a><span class="when">Falgun – February–March</span></div>
+    <p>Tibetan New Year celebrated by Sherpa and other Himalayan Buddhist communities, with monastery rituals, family gatherings and festive food.</p>
+    <div class="who">Communities: Sherpa and Himalayan Buddhist communities</div>
+  </article>
+
+  <article class="festival" data-category="Islamic">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=ramadan+%26+eid+al-fitr+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDg1kmubCOT7elNb2A48or0XBcWmTw%3A1796029810241&ei=cj0Na4WhDru7seMPsZGNoQY&ved=2ahUKEwiFouG2rK-YAxW7XWwGHbFII2QQ4dUDegQIBhAN&uact=5&oq=ramadan+%26+eid+al-fitr+in+nepal&gs_lp=Egtnd3Mtd2l6LWltZyIecmFtYWRhbiAmIGVpZCBhbC1maXRyIGluIG5lcGFsSKBJUJkOWNFGcAJ4AJABAJgB-wGgAZUNqgEFMC45LjG4AQPIAQD4AQGYAgKgAqoBwgIHECMYyQIYJ8ICBhAAGAcYHsICBBAAGB7CAgYQABgeGAqYAwCIBgGSBwMxLjGgB84GsgcDMC4xuAegAcIHAzItMsgHC4AIAQ&sclient=gws-wiz-img"><h3>Ramadan & Eid al-Fitr</h3> </a><span class="when">Islamic calendar – Dates vary</span></div>
+    <p>Ramadan is a month of fasting, prayer, charity and reflection. Eid al-Fitr marks its conclusion with communal prayers, visits and shared meals.</p>
+    <div class="who">Communities: Muslim communities across Nepal</div>
+  </article>
+
+  <article class="festival" data-category="Islamic">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=eid+al+adha+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDg_ruGWa1SqdcKkzACiJEOBt4m0jw%3A1796029828576&ei=hD0Na4_ZIofXseMPnoK_uQg&oq=ei&gs_lp=Egtnd3Mtd2l6LWltZyICZWkqBwgAGMkCGCcyBxAjGMkCGCcyBxAjGMkCGCcyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyCBAAGIAEGLEDMgsQABiABBixAxiDATIFEAAYgARI7ChQ_gdY3hpwAngAkAEAmAGwAaAB3gOqAQMwLjO4AQHIAQD4AQGYAgWgAosEqAIKwgIKECMYyQIY6gIYJ5gDDZIHAzIuM6AHuxGyBwMwLjO4B_YDwgcFMi00LjHIByCACAE&sclient=gws-wiz-img"><h3>Eid al-Adha</h3> </a><span class="when">Islamic calendar – Dates vary</span></div>
+    <p>A major Muslim observance associated with faith, generosity, prayer and sharing with family and people in need.</p>
+    <div class="who">Communities: Muslim communities</div>
+  </article>
+
+  <article class="festival" data-category="Christian">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=christmas+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhbUHW7MeMxONwSAsryotUR33ovhg%3A1796029892542&ei=xD0Na-O8IN-NnesPptu5mQ4&oq=c&gs_lp=Egtnd3Mtd2l6LWltZyIBYyoHCAEYyQIYJzIHECMYyQIYJzIHECMYyQIYJzIIEAAYgAQYsQMyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATIOEAAYgAQYigUYsQMYgwEyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBSPsjUPoGWLcScAJ4AJABAJgBkwGgAaUCqgEDMC4yuAEByAEA-AEBmAIEoALAAqgCCsICChAjGMkCGOoCGCfCAgoQABiABBiKBRhDwgINEAAYgAQYigUYQxixA5gDB5IHAzIuMqAHqQuyBwMwLjK4B7QCwgcDMi00yAcSgAgB&sclient=gws-wiz-img"><h3>Christmas</h3> </a><span class="when">Poush – December</span></div>
+    <p>Christians celebrate the birth of Jesus through church services, prayers, music, family gatherings and acts of giving. Public celebrations also take place in many towns.</p>
+    <div class="who">Communities: Christian communities</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=chhath&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiJi4hWJdanF9pmF22VhO0uxcTsOA%3A1796029923548&ei=4z0Na4G4IMDXseMPrZOIwQM&oq=ch&gs_lp=Egtnd3Mtd2l6LWltZyICY2gqBwgBGMkCGCcyBxAjGMkCGCcyBxAjGMkCGCcyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyDRAAGIAEGIoFGEMYsQMyChAAGIAEGIoFGEMyDhAAGIAEGIoFGLEDGIMBMggQABiABBixAzIIEAAYgAQYsQNIzRxQtQhYwQtwAXgAkAEAmAGUAaABowKqAQMwLjK4AQHIAQD4AQGYAgOgAsICqAIKwgIKECMYyQIY6gIYJ8ICCxAAGIAEGLEDGIMBmAMOkgcDMS4yoAfIDLIHAzAuMrgHtALCBwUyLTIuMcgHGIAIAQ&sclient=gws-wiz-img"><h3>Chhath</h3> </a><span class="when">Kartik / Chaitra – October–November / March–April</span></div>
+    <p>Devotees offer prayers to the setting and rising sun, often at rivers, ponds and other water bodies. The observance involves fasting, offerings and family participation.</p>
+    <div class="who">Communities: especially Maithil, Bhojpuri, Tharu and other Terai communities</div>
+  </article>
+
+  <article class="festival" data-category="Hindu">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=vivaha+panchami&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhbIONTNoXrvskRn850yUSzeaPlNg%3A1796029952722&ei=AD4Na9m8K4-bseMPo8Cj8Q0&oq=vi&gs_lp=Egtnd3Mtd2l6LWltZyICdmkqBwgAGMkCGCcyBxAjGMkCGCcyChAAGIAEGIoFGEMyCBAAGIAEGLEDMggQABiABBixAzIFEAAYgAQyCBAAGIAEGLEDMgsQABiABBiKBRixAzILEAAYgAQYsQMYgwEyCxAAGIAEGIoFGLEDMggQABiABBixA0jXFlC4BVjbCHABeACQAQCYAZUBoAGiAqoBAzAuMrgBAcgBAPgBAZgCA6ACwAKoAgrCAgoQIxjJAhjqAhgnwgIOEAAYgAQYigUYsQMYgwGYAwqSBwMxLjKgB4wMsgcDMC4yuAe1AsIHBTItMS4yyAcWgAgB&sclient=gws-wiz-img"><h3>Vivaha Panchami</h3> </a><span class="when">Mangsir – November–December</span></div>
+    <p>Commemorates the wedding of Sita and Rama. Janakpur is a major centre, with processions, religious ceremonies and cultural performances.</p>
+    <div class="who">Place: Janakpur; Maithil and Hindu traditions</div>
+  </article>
+
+  <article class="festival" data-category="Newar">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=mha+puja&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjrCt8gZd47B8wsRlogn8be65KbCQ%3A1796029983521&ei=Hz4Na-6iH_SdseMPvZ-qoAQ&oq=m&gs_lp=Egtnd3Mtd2l6LWltZyIBbSoHCAEYyQIYJzIHECMYyQIYJzIHECMYyQIYJzILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATILEAAYgAQYsQMYgwEyCxAAGIAEGLEDGIMBMggQABiABBixAzIOEAAYgAQYigUYsQMYgwEyCBAAGIAEGLEDSLpeUPkCWOpGcAN4AJABAJgBrgGgAdIDqgEDMC4zuAEByAEA-AEBmAIGoAL8A6gCCsICChAjGMkCGOoCGCfCAgoQABiABBiKBRhDwgIEEAAYA8ICBRAAGIAEmAMJkgcDMy4zoAexE7IHAzAuM7gH5wPCBwMyLTbIBx6ACAE&sclient=gws-wiz-img"><h3>Mha Puja </h3> </a><span class="when">Kartik – October–November</span></div>
+    <p>Newar families perform Mha Puja, a ritual honouring and purifying the self.</p>
+    <div class="who">Communities: Newar communities</div>
+  </article>
+
+  <article class="festival" data-category="Indigenous">
+    <div class="festival-top"> <a href="https://www.google.com/search?q=maghi+%28tharu+new+year%29&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjvORzQ81j5SkNNYNr59w8op47X4w%3A1796030024412&ei=SD4Na_XYGNmZhvcP05_PsQE&oq=ma&gs_lp=Egtnd3Mtd2l6LWltZyICbWEqBwgAGMkCGCcyBxAjGMkCGCcyBxAjGMkCGCcyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyBBAAGAMyCxAAGIAEGLEDGIMBMgsQABiABBixAxiDATIIEAAYgAQYsQMyCBAAGIAEGLEDSPoeUMgIWKgOcAF4AJABAJgBtwGgAdYCqgEDMC4yuAEByAEA-AEBmAIDoALuAqgCCsICChAjGMkCGOoCGCeYAwmSBwMxLjKgB-cMsgcDMC4yuAfkAsIHAzItM8gHEYAIAQ&sclient=gws-wiz-img"><h3>Maghi (Tharu New Year)</h3> </a><span class="when">Magh – January</span></div>
+    <p>For many Tharu communities, Maghi is a major new-year celebration and a time for family visits, feasts, music, dance and community decisions.</p>
+    <div class="who">Communities: Tharu, with local variations</div>
+  </article>
+
+</div>
+  <div class="no-results" id="noResults">No matching festival found. Try another spelling or choose “All festivals”.</div>
+  <div class="note"><strong>Calendar note:</strong> This is a cultural guide, not an official holiday calendar. Festival dates move according to lunar calculations and local decisions; some festivals have different dates or names in different communities.</div>
+ </div>
+</section>
+
+<section class="section" id="communities">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">People & communities</div><h2>Many communities, many cultural worlds</h2><p>The examples below are introductions, not complete descriptions of any group. Communities are internally diverse, and people may identify with more than one language, place, faith or tradition.</p></div>
+  <div class="community-grid">
+   <article class="community"><a href="https://www.google.com/search?q=Newar&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjoAU5G8JJ7-Lwd6YAFA3eic51EWw%3A1796030054197&ei=Zj4Na-DDC6C1hvcP8N-dmAU&ved=2ahUKEwjgjourra-YAxWgmuEIHfBvB1MQ4dUDegQIBhAN&oq=Newar&gs_lp=Egtnd3Mtd2l6LWltZyIFTmV3YXIyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyEBAAGIAEGIoFGEMYsQMYgwEyBBAAGAMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESMEmUPYOWPYOcAF4AJABAJgBhwGgAYcBqgEDMC4xuAEMyAEA-AEB-AECmAICoAKbAagCCsICChAjGMkCGOoCGCeYAwqSBwMxLjGgB8IEsgcDMC4xuAeRAcIHAzItMsgHD4AIAQ&sclient=gws-wiz-img"> <h3> Newar </h3> </a><p>Indigenous to the Kathmandu Valley, with rich urban traditions of bahal and bahi courtyards, paubha painting, metalwork, wood carving, jatras, masked dances, ritual music and distinctive cuisine.</p><small>Living traditions: Indra Jatra, Bisket Jatra, Mha Puja, Yomari Punhi</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Tamang&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjCzvNXDC6BbDcOkP47yppQCjorYA%3A1796032544343&ei=IEgNa76xFPOlhvcP67a_6Q4&ved=2ahUKEwi-wb3Otq-YAxXzkuEIHWvbL-0Q4dUDegQIBhAN&uact=5&oq=Tamang&gs_lp=Egtnd3Mtd2l6LWltZyIGVGFtYW5nMggQABiABBixAzILEAAYgAQYsQMYgwEyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjeE1CNCViNCXABeACQAQCYAZIBoAGSAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACpgGoAgrCAgoQIxjJAhjqAhgnmAMKkgcDMS4xoAeeBLIHAzAuMbgHnAHCBwUyLTEuMcgHDoAIAQ&sclient=gws-wiz-img"><h3>Tamang</h3> </a><p>Strong cultural traditions in the hills around the Kathmandu Valley and beyond, including Tamang language, damphu music, selo songs, community dances, Buddhist practices and local oral histories.</p><small>Living traditions: Sonam Lhosar, Tamang Selo</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Gurung+%2F+Tamu&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDg5YZJPNx2YSYUBkowPRw9PbEZMdg%3A1796032599267&ei=V0gNa4rWD-OohvcPl6LY0AM&ved=2ahUKEwjK3dXotq-YAxVjlOEIHRcRFjoQ4dUDegQIBhAN&uact=5&oq=Gurung+%2F+Tamu&gs_lp=Egtnd3Mtd2l6LWltZyINR3VydW5nIC8gVGFtdTIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIGEAAYBRgeMgYQABgIGB4yBhAAGAgYHjIGEAAYCBgeSMARUPcKWPcKcAF4AJABAJgBhAGgAYQBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKYAagCCsICChAjGMkCGOoCGCeYAwuSBwMxLjGgB8sEsgcDMC4xuAeMAcIHAzItMsgHDIAIAQ&sclient=gws-wiz-img"><h3>Gurung / Tamu</h3> </a><p>Known for Tamu language and heritage, rodhi social traditions, songs, dances, distinctive dress, mountain livelihoods and diverse Buddhist, Bon and other local practices.</p><small>Living traditions: Tamu Lhosar, Ghatu and Sorathi dance traditions</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Magar&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgkAhqtAbhLalsP_JUcNKxZXhtiEQ%3A1796032624875&ei=cEgNa7TrNIyhhvcPnOXk0QY&ved=2ahUKEwi04_D0tq-YAxWMkOEIHZwyOWoQ4dUDegQIBhAN&uact=5&oq=Magar&gs_lp=Egtnd3Mtd2l6LWltZyIFTWFnYXIyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyEBAAGIAEGIoFGEMYsQMYgwEyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjMEFDrCljrCnABeACQAQCYAaMBoAGjAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACugGoAgrCAgoQIxjJAhjqAhgnmAMOkgcDMS4xoAfQBLIHAzAuMbgHrAHCBwMyLTLIBw6ACAE&sclient=gws-wiz-img"><h3>Magar</h3> </a><p>A diverse group with several languages and regional identities. Traditions include community dances, oral histories, local deities, nature-centred rituals and agricultural celebrations.</p><small>Living traditions: Bhume, Kaura and other regional dances</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Rai+%2F+Kirat&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjGFUe63I5eB38j8PwLnBLubmux6w%3A1796032644668&ei=hEgNa_mgKOWghvcPku7p0QM&ved=2ahUKEwj58qj-tq-YAxVlkOEIHRJ3OjoQ4dUDegQIBhAN&uact=5&oq=Rai+%2F+Kirat&gs_lp=Egtnd3Mtd2l6LWltZyILUmFpIC8gS2lyYXQyBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yBBAAGB4yCBAAGAUYHhgKMgYQABgIGB4yBhAAGAgYHkiWClCCBViCBXABeACQAQCYAYsBoAGLAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACnQGoAgrCAgoQIxjJAhjqAhgnmAMMkgcDMS4xoAe3BLIHAzAuMbgHkAHCBwMyLTLIBwuACAE&sclient=gws-wiz-img"><h3>Rai / Kirat</h3> </a><p>Rai communities include many language and clan groups. Mundhum oral knowledge, ancestor and nature relationships, community ritual specialists and Sakela dance are important in many areas.</p><small>Living traditions: Ubhauli, Udhauli, Sakela</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Limbu+%2F+Yakthung&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgJoKdqomcIy_oFQa7yvlVIuCV7_g%3A1796032666025&ei=mkgNa5h-qLWG9w_OzYCYCA&ved=2ahUKEwiYs8CIt6-YAxWomuEIHc4mAIMQ4dUDegQIBhAN&uact=5&oq=Limbu+%2F+Yakthung&gs_lp=Egtnd3Mtd2l6LWltZyIQTGltYnUgLyBZYWt0aHVuZzIEEAAYHjIGEAAYCBgeMgYQABgIGB4yBhAAGAgYHkiOD1DGCVjGCXABeACQAQCYAacBoAGnAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACugGoAgrCAgoQIxjJAhjqAhgnmAMLkgcDMS4xoAejArIHAzAuMbgHrgHCBwUyLTEuMcgHDIAIAQ&sclient=gws-wiz-img"><h3>Limbu / Yakthung</h3></a> <p>Yakthung language and identity are carried through Mundhum, oral histories, community rituals, traditional music, weaving and dances such as Dhan Nach.</p><small>Living traditions: Chasok Tangnam, Ubhauli and Udhauli</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Tharu&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDheoM1z1Bm3MbENycR6lU5nbvEpYA%3A1796032689182&ei=sUgNa_3RCsilhvcPu_SimAE&ved=2ahUKEwi97sWTt6-YAxXIkuEIHTu6CBMQ4dUDegQIBhAN&uact=5&oq=Tharu&gs_lp=Egtnd3Mtd2l6LWltZyIFVGhhcnUyChAAGIAEGIoFGEMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgARI9RJQxQtYxQtwAXgAkAEAmAGmAaABpgGqAQMwLjG4AQPIAQD4AQH4AQKYAgKgArkBqAIKwgIKECMYyQIY6gIYJ5gDCpIHAzEuMaAHhQSyBwMwLjG4B68BwgcDMi0yyAcKgAgB&sclient=gws-wiz-img"><h3>Tharu</h3> </a><p>Tharu communities of the Terai have varied languages, house-painting and craft traditions, agricultural knowledge, distinctive food, music and dances, including regional forms of Sakhiya and Jhumra.</p><small>Living traditions: Maghi, Jitiya, Sakhiya dance</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Sherpa&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjscyurI0PfAH0MFSAp9loOndQdLw%3A1796032716366&ei=zEgNa7z0FdCchvcPgt2FsQo&ved=2ahUKEwi8isGgt6-YAxVQjuEIHYJuIaYQ4dUDegQIBhAN&uact=5&oq=Sherpa&gs_lp=Egtnd3Mtd2l6LWltZyIGU2hlcnBhMgoQABiABBiKBRhDMgsQABiABBixAxiDATIIEAAYgAQYsQMyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESPkLUOUFWOUFcAF4AJABAJgBigGgAYoBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKcAagCCsICChAjGMkCGOoCGCeYAwqSBwMxLjGgB7EEsgcDMC4xuAeSAcIHAzItMsgHDYAIAQ&sclient=gws-wiz-img"><h3>Sherpa</h3> </a><p>Himalayan communities with Tibetan-related languages and Buddhist traditions, monastery culture, mountain knowledge, trade and mountaineering histories, and local forms of music and dance.</p><small>Living traditions: Gyalpo Lhosar, Mani Rimdu</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=maithil+community&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjpdqw_gWFSfD8QxYtovYsSwVnb0g%3A1796032959058&ei=v0kNa6SJA4eYhvcPiKLlsA4&oq=Maithil+co&gs_lp=Egtnd3Mtd2l6LWltZyIKTWFpdGhpbCBjbyoFCAAYgAQyBRAAGIAEMgUQABiABDIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIGEAAYBRgeMgYQABgIGB4yBhAAGAgYHkj5G1CAA1imD3ABeACQAQCYAYEBoAH8AqoBAzAuM7gBAcgBAPgBAZgCBKACmgPCAgoQABiABBiKBRhDwgIHEAAYgAQYCpgDAIgGAZIHAzEuM6AHrw-yBwMwLjO4B5EDwgcDMi00yAcUgAgB&sclient=gws-wiz-img"><h3>Maithil</h3></a><p>Strongly associated with the eastern and central Terai, especially Mithila. Traditions include Maithili language and literature, kohbar and aripana art, wedding songs, ritual painting and Chhath observances.</p><small>Living traditions: Chhath, Sama-Chakeva, Vivaha Panchami</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=thakali+community&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhM02iSLOPg_PSpEd1SqSCYix0N1Q%3A1796032768171&ei=AEkNa_vzCbGWhvcP_Py4oQw&oq=Thakali++co&gs_lp=Egtnd3Mtd2l6LWltZyILVGhha2FsaSAgY28qBQgAGIAEMgUQABiABDIEEAAYHjIEEAAYHjIEEAAYHjIEEAAYHjIGEAAYBRgeMgYQABgFGB4yBhAAGAUYHjIGEAAYBRgeMgYQABgFGB5I3dwBUIwMWKjOAXABeACQAQCYAacBoAHDBKoBAzAuNLgBAcgBAPgBAZgCBaAC5wTCAhAQABiABBiKBRhDGLEDGIMBwgIGEAAYBxgewgIKEAAYgAQYigUYQ5gDAIgGAZIHAzEuNKAHoRSyBwMwLjS4B98EwgcDMi01yAcYgAgB&sclient=gws-wiz-img"><h3>Thakali</h3> </a><p>Communities historically associated with the Thak Khola region, with distinctive foodways, trade histories, household and clan traditions, Buddhist and Bon influences, and regional architecture.</p><small>Living traditions: Lha Phewa and local household rituals</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Dalit+communities&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDgN1Xj7t0-5DWl8YixWBrVHVo0XZQ%3A1796032798839&ei=HkkNa_jHMueqhvcP9t-csAM&ved=2ahUKEwj4zurHt6-YAxVnleEIHfYvBzYQ4dUDegQIBhAN&uact=5&oq=Dalit+communities&gs_lp=Egtnd3Mtd2l6LWltZyIRRGFsaXQgY29tbXVuaXRpZXMyBRAAGIAEMgQQABgeMgQQABgeSOcNUNAHWNAHcAF4AJABAJgBpQGgAaUBqgEDMC4xuAEDyAEA-AEB-AECmAICoAK4AagCCsICChAjGMkCGOoCGCeYAwuSBwMxLjGgB7EBsgcDMC4xuAesAcIHBTItMS4xyAcLgAgB&sclient=gws-wiz-img"><h3>Dalit communities</h3> </a><p>Many distinct communities with important histories of skill, labour, music, metalwork, leatherwork, tailoring, performance and resistance. Their identities and traditions should be recognised without reducing people to occupations.</p><small>Living traditions: local music, craft, festivals and oral histories</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Muslim+communities+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDi0-S1AT-oKN9__J7cGuSX2pqx0qg%3A1796032842298&ei=SkkNa__cEduVhvcP7pKv0Qs&ved=2ahUKEwj_qcfct6-YAxXbiuEIHW7JK7oQ4dUDegQIBhAN&uact=5&oq=Muslim+communities+in+nepal&gs_lp=Egtnd3Mtd2l6LWltZyIbTXVzbGltIGNvbW11bml0aWVzIGluIG5lcGFsSK0mUENYuCNwAXgAkAEAmAGrAaABwwmqAQMwLjm4AQPIAQD4AQGYAgegArAGwgIGEAAYBxgewgIKEAAYgAQYigUYQ8ICBRAAGIAEwgIEEAAYHpgDAIgGAZIHAzEuNqAHkB6yBwMwLja4B6gGwgcDMi03yAcggAgB&sclient=gws-wiz-img"><h3>Muslim communities</h3> </a><p>Muslim Nepalis include diverse regional, linguistic and family histories, with traditions of mosque life, religious learning, charity, food, poetry and community celebration.</p><small>Living traditions: Ramadan, Eid al-Fitr, Eid al-Adha</small></article>
+   <article class="community"> <a href="https://www.google.com/search?q=Other+communities+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDhyW5EBZpnh0h8WgwbDjSBGMJ1XDw%3A1796032849653&ei=UUkNa7yrJ6qZhvcPvLHr4Ak&ved=2ahUKEwj8l4jgt6-YAxWqjOEIHbzYGpwQ4dUDegQIBhAN&uact=5&oq=Other+communities+in+nepal&gs_lp=Egtnd3Mtd2l6LWltZyIaT3RoZXIgY29tbXVuaXRpZXMgaW4gbmVwYWxIhj1Q-AhYoDpwAXgAkAEAmAGvAaABzwuqAQQwLjEwuAEDyAEA-AEB-AECmAIHoAKTB6gCCsICChAjGMkCGOoCGCfCAgUQABiABMICBBAAGB7CAgYQABgIGB6YAw2SBwMxLjagB6UbsgcDMC42uAeFB8IHBzAuMS41LjHIByGACAE&sclient=gws-wiz-img"><h3>Other communities</h3> </a><p>Rajbanshi, Dhimal, Santhal, Danuwar, Chepang, Sunuwar, Yakkha, Thami, Bhujel, Kumal, Majhi, Bote, Lepcha, Byansi and many others contribute distinct languages, knowledge and cultural practices.</p><small>Explore locally documented traditions with community guidance</small></article>
+  </div>
+  <div class="note">A respectful cultural guide should not assume that every member of a community follows the same religion, dress, custom or festival. Traditions change over time and are interpreted differently by individuals and families.</div>
+ </div>
+</section>
+
+<section class="section alt" id="living-heritage">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Living heritage</div><h2>Traditions carried from one generation to the next</h2><p>Heritage is not only old buildings. It also lives in spoken stories, songs, skills, rituals, celebrations, knowledge of land and water, and the ways people care for one another.</p></div>
+  <div class="grid">
+   <article class="card"><div class="symbol">🗣️</div><h3>Languages & oral knowledge</h3><p>Nepali, Nepal Bhasa, Maithili, Bhojpuri, Tharu languages, Tamang, Gurung, Magar languages, Rai and Limbu languages, Sherpa and many more. Oral epics, proverbs, folktales, clan histories and Mundhum traditions carry knowledge.</p></article>
+   <article class="card"><div class="symbol">🎭</div><h3>Dance & performance</h3><p>Examples include Lakhey, Ghatu, Sorathi, Maruni, Kaura, Dhan Nach, Sakela, Tamang Selo performance, Deuda, Jhyाउरे, Charya and regional masked dances.</p></article>
+   <article class="card"><div class="symbol">🥁</div><h3>Music & instruments</h3><p>Traditional instruments include madal, sarangi, bansuri, damphu, dhimay, bhusya, narsingha, panchai baja, tungna and regional drums, flutes and ritual instruments.</p></article>
+   <article class="card"><div class="symbol">🧵</div><h3>Crafts & hand skills</h3><p>Wood carving, metal casting, repoussé, paubha and thangka painting, pottery, weaving, basketry, stone carving, paubha preparation, handmade paper and traditional jewellery.</p></article>
+   <article class="card"><div class="symbol">🌾</div><h3>Seasonal & farming knowledge</h3><p>Rice planting, seed saving, terrace farming, irrigation canals, community water systems, transhumance, medicinal plants, forest knowledge and seasonal food preservation.</p></article>
+   <article class="card"><div class="symbol">🕯️</div><h3>Rituals & life passages</h3><p>Birth welcomes, naming ceremonies, rice-feeding (pasni), coming-of-age observances, marriage customs, funeral rites, ancestor remembrance and local rites of passage vary widely.</p></article>
+   <article class="card"><div class="symbol">🏘️</div><h3>Community institutions</h3><p>Guthi systems in Newar communities, monasteries, temples, community forests, village councils, traditional mutual-help groups and local associations have shaped shared responsibilities.</p></article>
+   <article class="card"><div class="symbol">🧘</div><h3>Faith & spiritual practice</h3><p>Hindu, Buddhist, Kirat, Bon, Muslim, Christian, Jain, Sikh and other traditions are part of Nepal's religious landscape. Local practices can blend, coexist or remain distinct.</p></article>
+   <article class="card"><div class="symbol">🎨</div><h3>Visual & decorative arts</h3><p>Mithila painting, Tharu wall art, mandalas, paubha, thangka, rangoli, alpana, aripana, wood-carved windows, toranas and ritual designs decorate homes and sacred spaces.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="food">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Everyday culture</div><h2>Food, clothing, homes & hospitality</h2><p>Food and dress are living expressions of geography, climate, history, faith and family. The examples below are well-known, but no dish or outfit represents every Nepali person.</p></div>
+  <div class="two-col">
+   <div class="list-card"><h3>🍚 Foods and festive dishes</h3><ul><li>Dal-bhat-tarkari, gundruk, sinki, achar and dhido</li><li>Newari foods: yomari, bara, chatamari, choila, samay baji, kwati and juju dhau</li><li>Terai and Mithila foods: litti, thekua, malpua, fish preparations, sattu and seasonal dishes</li><li>Himalayan and hill foods: thukpa, tsampa, phapar, buckwheat dishes, yak products and momo</li><li>Festival foods: sel roti, anarsa, khapse, til ko laddu, chaku, tarul, kheer and special family recipes</li></ul></div>
+   <div class="list-card"><h3>👘 Dress and adornment</h3><ul><li>Daura-suruwal, gunyu-cholo, sari, kurta-suruwal and regional everyday clothing</li><li>Dhaka topi and traditional woven textiles</li><li>Community-specific garments, shawls, wraps, waistcoats and ornaments</li><li>Newar, Gurung, Magar, Tharu, Tamang, Sherpa, Limbu and other communities have varied dress traditions</li><li>Jewellery, beadwork, silver ornaments and ceremonial accessories carry local meanings</li></ul></div>
+   <div class="list-card"><h3>🏡 Homes and architecture</h3><ul><li>Newar brick-and-timber courtyard houses and intricately carved windows</li><li>Stone, slate, timber and mud homes adapted to mountain and hill climates</li><li>Tharu houses with decorated walls, courtyards and local materials</li><li>Traditional settlements, water spouts, pati, pauwa, dhunge dhara and community squares</li><li>Monasteries, gompas, temples, stupas, shrines and sacred landscapes</li></ul></div>
+   <div class="list-card"><h3>🤝 Social customs and hospitality</h3><ul><li>Namaste or Namaskar as common greetings; local greetings differ by language and community</li><li>Respectful forms of address for elders, teachers and relatives</li><li>Offering food, tea or a place to sit as a gesture of welcome</li><li>Removing shoes before entering many homes and sacred interiors</li><li>Family gatherings, shared meals, community labour and reciprocal support</li></ul></div>
+  </div>
+  <div class="note">Customs around food, touch, dress, gender, marriage and religious spaces can differ significantly. Ask politely rather than assuming one rule applies everywhere.</div>
+ </div>
+</section>
+
+<section class="section alt" id="heritage-sites">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Places that hold memory</div><h2>Historic and sacred heritage</h2><p>Nepal's cultural landscape includes temples, stupas, palaces, monasteries, old settlements, pilgrimage routes and sacred natural places.</p></div>
+  <div class="heritage-grid">
+   <article class="heritage"> <a href="https://www.google.com/search?sca_esv=86d1d7364d4c4a4a&sxsrf=AKL5yDh7xni4P-QMTr0Uc2Pp6EW_IWY2Ew:1796025970505&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVdLmrLcUHX_SwxOCJnubtIKNvN2rYC17NpekXnCmQf8EypGJFbpWnR7Z7CuP-lJJ7WctbxRAtuVzf-omxsfcMn9L6z_gekbNEbCjinhaMEXcK8e4FXi3cRWbOSxOgGcyGhMTASt2ZGzQPYd3q3H1_Y2TdTSvNDhXJ9-TVEyQaA_29lNMkA&q=Kathmandu+Valley&sa=X&ved=2ahUKEwieq-qPnq-YAxX_ieEIHTgqHooQtKgLegQIHBAB&biw=1436&bih=677&dpr=1.34"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY00IBb_WS3Hd2fNs5xXzI5B3jv-LuMgN75vy2kwBmaw&s=10" alt="Kathmandu Valley temple architecture"> </a><div><h3>Kathmandu Valley</h3><p>Its seven monument zones include the Durbar Squares of Kathmandu, Patan and Bhaktapur; Pashupatinath; Changu Narayan; Swayambhunath; and Boudhanath.</p></div> </article>
+   <article class="heritage"> <a href="https://www.google.com/search?q=The+birthplace+of+Siddhartha+Gautama&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiDTXgRahEl1InJRW8YK1HKdj7r6A%3A1796025983972&ei=fy4Na-jwOuaVhvcPqIbAmQw&ved=2ahUKEwiorKCWnq-YAxXmiuEIHSgDMMMQ4dUDegQIBhAN&uact=5&oq=The+birthplace+of+Siddhartha+Gautama&gs_lp=Egtnd3Mtd2l6LWltZyIkVGhlIGJpcnRocGxhY2Ugb2YgU2lkZGhhcnRoYSBHYXV0YW1hMgQQABgeSKcPUKYJWKYJcAF4AJABAJgBxQGgAcUBqgEDMC4xuAEDyAEA-AEB-AECmAICoALWAagCCsICChAjGMkCGOoCGCeYAwmSBwUxLjAuMaAHO7IHAzItMbgHzQHCBwMyLTLIBwuACAE&sclient=gws-wiz-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj374klNl6JDCubyW_c9w100VM95yUxo5MOqhsUX4CXA&s=10" alt="Lumbini sacred garden"> </a><div><h3>Lumbini</h3><p>The birthplace of Siddhartha Gautama, the Buddha, and an international centre of Buddhist pilgrimage and study.</p></div> </article>
+   <article class="heritage"> <a href="https://www.google.com/search?q=Sagarmatha+National+Park&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDjWwC6lNX1zE3B5lRbtt8x8oSzeoQ%3A1796026124089&ei=DC8Na-b-BPechvcP6uq-yAw&ved=2ahUKEwjmtIjZnq-YAxV3juEIHWq1D8kQ4dUDegQIBhAN&uact=5&oq=Sagarmatha+National+Park&gs_lp=Egtnd3Mtd2l6LWltZyIYU2FnYXJtYXRoYSBOYXRpb25hbCBQYXJrMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEjFEFCzCVizCXABeACQAQCYAZgBoAGYAaoBAzAuMbgBA8gBAPgBAfgBApgCAqACqgGoAgrCAgoQIxjJAhjqAhgnmAMIkgcDMS4xoAfFBbIHAzAuMbgHoQHCBwMyLTLIBw2ACAE&sclient=gws-wiz-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDqRUX363JVie4Cf5-6h9I8iVYxT4SkGqkv_0VB0pcNQ&s=10" alt="Himalayan landscape"> </a><div><h3>Sagarmatha National Park </h3 ><p>A natural World Heritage landscape whose mountains and Sherpa cultural setting are deeply connected with Himalayan life.</p></div> </article>
+   <article class="heritage"> <a href="https://www.google.com/search?q=Chitwan+National+Park&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDj5WpP7o04pFIHZcS-u-KJZClXsQg%3A1796026169337&ei=OS8Na_OOFJSzhvcPjsTz0Qk&ved=2ahUKEwizj9Lunq-YAxWUmeEIHQ7iPJoQ4dUDegQIBhAN&uact=5&oq=Chitwan+National+Park&gs_lp=Egtnd3Mtd2l6LWltZyIVQ2hpdHdhbiBOYXRpb25hbCBQYXJrMg0QABiABBiKBRhDGLEDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgUQABiABDIFEAAYgAQyBRAAGIAESNkPUJUJWJUJcAF4AJABAJgBmAGgAZgBqgEDMC4xuAEDyAEA-AEB-AECmAICoAKtAagCCsICChAjGMkCGOoCGCeYAw2SBwMxLjGgB8cFsgcDMC4xuAegAcIHBTItMS4xyAcQgAgB&sclient=gws-wiz-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPvXa9fYzgNN1QhXnZZLpUGpe0ztl84kChGZOwPgCLLQ&s=10" alt="Forest and wildlife landscape"></a><div><h3>Chitwan National Park</h3><p>A natural World Heritage site in the Terai, within a wider landscape of Tharu communities and long-standing relationships with forests and rivers.</p></div> </article>
+   <article class="heritage"> <a href="https://www.google.com/search?q=Stupas+%26+monasteries+in+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDi1hJxhDxnQrTdItMinQpPSiFy6sA%3A1796026234410&ei=ei8Na77MGPephvcP_MXRgQg&ved=2ahUKEwi-8dWNn6-YAxX3lOEIHfxiNIAQ4dUDegQIBhAN&uact=5&oq=Stupas+%26+monasteries+in+nepal&gs_lp=Egtnd3Mtd2l6LWltZyIdU3R1cGFzICYgbW9uYXN0ZXJpZXMgaW4gbmVwYWxI3T5QmAlYqzxwAngAkAEAmAG-AaAB0gyqAQQwLjEwuAEDyAEA-AEBmAICoAKtAcICBBAAGB7CAgYQABgIGB6YAwDiAwUSATEgQIgGAZIHAzEuMaAHvwKyBwMwLjG4B6UBwgcFMC4xLjHIBweACAE&sclient=gws-wiz-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWaaaJDDfMynq4eiNQ3VFU0otufMjJpW9AfHny6UcxzQ&s=10" alt="Buddhist stupa"> </a><div><h3>Stupas & monasteries</h3><p>Boudhanath, Swayambhunath and monasteries across the hills and Himalaya are centres of devotion, learning, art and community life.</p></div> </article>
+   <article class="heritage"> <a href="https://www.google.com/search?q=Historic+towns+%26+pilgrimage+places+of+nepal&sca_esv=86d1d7364d4c4a4a&udm=2&biw=1436&bih=677&sxsrf=AKL5yDiMA44y_Z0kKVo2talFUe4wF1RK2Q%3A1796026280965&ei=qC8Na8XAOsichvcPi8Pl2AI&ved=2ahUKEwjFtO-jn6-YAxVIjuEIHYthGSsQ4dUDegQIBhAN&uact=5&oq=Historic+towns+%26+pilgrimage+places+of+nepal&gs_lp=Egtnd3Mtd2l6LWltZyIrSGlzdG9yaWMgdG93bnMgJiBwaWxncmltYWdlIHBsYWNlcyBvZiBuZXBhbEjuJ1DTA1iFInABeACQAQCYAdABoAGKC6oBBTAuOC4xuAEDyAEA-AEBmAIAoAIAmAMA4gMFEgExIECIBgGSBwCgB2yyBwC4BwDCBwDIBwCACAE&sclient=gws-wiz-img"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC4G9Il0kAO4hxFNr-QLPAWQ92D9cBFimW2RRIpl9rWg&s=10" alt="Historic temple and carved architecture"> </a><div><h3>Historic towns & pilgrimage places</h3><p>Janakpur, Gorkha, Bandipur, Tansen, Kirtipur, Panauti, Dolakha, Muktinath and countless local sacred places preserve regional histories.</p></div> </article>
+  </div>
+  <div class="note">UNESCO World Heritage status and national heritage listing are different categories. This section is an introduction, not a complete inventory of protected monuments or sacred sites.</div>
+ </div>
+</section>
+
+<section class="section" id="calendar">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">A year of traditions</div><h2>Quick month-by-month guide</h2><p>Many festivals follow lunar dates, so the month shown is approximate. Use this as a discovery guide, not a date planner.</p></div>
+  <div class="months">
+   <div class="month"><b>Baisakh · Apr/May</b><p>Nepali New Year, Bisket Jatra, Buddha Jayanti, Ubhauli / Sakela</p></div>
+   <div class="month"><b>Jestha · May/Jun</b><p>Ubhauli observances, local jatras and seasonal worship</p></div>
+   <div class="month"><b>Asar · Jun/Jul</b><p>Ropain Day, Bhume celebrations, Guru Purnima</p></div>
+   <div class="month"><b>Shrawan · Jul/Aug</b><p>Naag Panchami, Janai Purnima, Gunla begins</p></div>
+   <div class="month"><b>Bhadra · Aug/Sep</b><p>Gai Jatra, Krishna Janmashtami, Teej, Indra Jatra (often begins)</p></div>
+   <div class="month"><b>Ashwin · Sep/Oct</b><p>Jitiya, Dashain and local harvest observances</p></div>
+   <div class="month"><b>Kartik · Oct/Nov</b><p>Tihar, Mha Puja, Nepal Sambat, Chhath</p></div>
+   <div class="month"><b>Mangsir · Nov/Dec</b><p>Udhauli, Yomari Punhi, Vivaha Panchami</p></div>
+   <div class="month"><b>Poush · Dec/Jan</b><p>Tamu Lhosar, Christmas, winter community festivals</p></div>
+   <div class="month"><b>Magh · Jan/Feb</b><p>Maghi, Maghe Sankranti, Sonam Lhosar (date varies)</p></div>
+   <div class="month"><b>Falgun · Feb/Mar</b><p>Maha Shivaratri, Holi, Gyalpo Lhosar (date varies)</p></div>
+   <div class="month"><b>Chaitra · Mar/Apr</b><p>Ghode Jatra, Ram Navami, Chaitra Chhath and local jatras</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section alt">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Respect & preservation</div><h2>Culture is living. Let it keep living.</h2><p>Traditions are not frozen in the past. Communities adapt them, debate them, renew them and pass them on in new ways.</p></div>
+  <div class="grid">
+   <article class="card"><div class="symbol">📚</div><h3>Protect languages</h3><p>Support mother-tongue education, local publications, oral-history projects and young people learning community languages.</p></article>
+   <article class="card"><div class="symbol">🧑‍🎨</div><h3>Value culture bearers</h3><p>Recognise artists, ritual practitioners, musicians, craftspeople, elders, farmers and knowledge holders as experts.</p></article>
+   <article class="card"><div class="symbol">🌱</div><h3>Preserve with communities</h3><p>Heritage protection should include the people whose lives, knowledge and responsibilities keep these places and practices meaningful.</p></article>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div class="footer-inner"><div><a class="brand" href="index.html" style="color:white">EXPLORE <span>NEPAL</span></a><p>Culture & Heritage — Meet the Traditions. An evolving introduction to the many cultural worlds of Nepal. This page is designed to grow through community-led research and careful documentation.</p></div>
+   <div class="footer-links"><a href="index.html">Home</a><a href="#festivals">Festivals</a><a href="#communities">Communities</a><a href="#living-heritage">Living Heritage</a></div>
+  </div>
+  <div class="copyright">© Explore Nepal · Educational cultural guide · Dates and practices may vary by place, calendar and community.</div>
+ </div>
+</footer>
+<button class="backtop" id="backtop" aria-label="Back to top">↑</button>
+<script>
+const menu=document.getElementById('menu'), nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const search=document.getElementById('festivalSearch'), cards=[...document.querySelectorAll('.festival')], filters=[...document.querySelectorAll('.filter')], empty=document.getElementById('noResults');
+let category='all';
+function filterFestivals(){const q=search.value.toLowerCase().trim();let shown=0;cards.forEach(card=>{const matchCategory=category==='all'||card.dataset.category===category;const matchText=card.innerText.toLowerCase().includes(q);const visible=matchCategory&&matchText;card.style.display=visible?'':'none';if(visible)shown++});empty.style.display=shown?'none':'block'}
+search.addEventListener('input',filterFestivals);
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));btn.classList.add('active');category=btn.dataset.filter;filterFestivals()}));
+const topBtn=document.getElementById('backtop');window.addEventListener('scroll',()=>topBtn.style.display=window.scrollY>500?'block':'none');topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
