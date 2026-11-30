@@ -1,39 +1,28 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/koshi.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/madhesh.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/bagmati.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/gandaki.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/lumbini.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/karnali.html</loc>
   </url>
-
   <url>
     <loc>https://explorenepal-kappa.vercel.app/pages/provinces/sudurpashchim.html</loc>
   </url>
-
 </urlset>
